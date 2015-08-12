@@ -17,14 +17,23 @@ The application supports more data mining backends. You have to configure at lea
 The application supports login using a Facebook or Google account. This feature is only optional. If you would like to use it, you need to register the installation of EasyMinerCenter as an application for the selected social network.
 
 ### Facebook
-To support of login using a Facebook account, you have to register a new Facebook application. You need to get an **App ID** and **Secret Code**.
-1. Go to the page: https://developers.facebook.com/docs/apps/register
-2. If you do not have a Facebook developer account, you have to configure it.
-3. Use the link **Create new Facebook App**. The platform should be **Web page** (WWW).
-4. Fill in the application name, the application URL and *skip to the Developer Dashboard* (https://developers.facebook.com/apps)
-5. Copy the **App ID** and **App Secret** to the install wizard of EasyMinerCenter.
-6. Go to the Facebook application **Settings**. You have to input the application domain and contact e-mail. Optionally, you can also add an application icon and description.
-7. On the page **Status & Review**, switch the application to *public mode*. You do not have submit the application to review!
+To support of login using a Facebook account, you have to register a new Facebook application. You need to get an **App ID** and **App Secret Code**.
+
+ 1. Go to the page: https://developers.facebook.com/docs/apps/register
+ 2. If you do not have a Facebook developer account, you have to configure it.
+ 3. Use the link **Create new Facebook App**. The platform should be **Web page** (WWW).
+ 4. Fill in the application name, the application URL and *skip to the Developer Dashboard* (https://developers.facebook.com/apps)
+ 5. Copy the **App ID** and **App Secret** to the install wizard of EasyMinerCenter.
+ 6. Go to the Facebook application **Settings**. You have to input the application domain and contact e-mail. Optionally, you can also add an application icon and description.
+ 7. On the page **Status & Review**, switch the application to *public mode*. You do not have submit the application to review!
 
 ### Google Account
+To support of login using a Google account, you have to register a new Google application project. You need to get an **Client ID** and **Client Secret Code**.
 
+ 1. Go to the Google Developers Console: https://console.developers.google.com
+ 2. Use the link **Create project** and write the new project name.
+ 3. Go to the page **APIs & auth -> Consent screen** and write the public project name
+ 4. Go to the page **APIs & auth -> Credentials** and use the link **Create new Client ID**.
+   * Application type: **Web application**
+   * Authorized redirect URIs: You have to input the redirect URL. The URL should be {APPLICATION_URL}**/em/user/oauth-google**. If necessary, you can also configure more redirect URLs - for example for distribution and testing installation.
+   * Copy the **Client ID** and **Secret Code** to the EasyMinerCenter install wizard.
