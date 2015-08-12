@@ -37,3 +37,6 @@ To support of login using a Google account, you have to register a new Google ap
    * Application type: **Web application**
    * Authorized redirect URIs: You have to input the redirect URL. The URL should be {APPLICATION_URL}**/em/user/oauth-google**. If necessary, you can also configure more redirect URLs - for example for distribution and testing installation.
  5. Copy the **Client ID** and **Secret Code** from the page **APIs & auth -> Credentials** to the EasyMinerCenter install wizard.
+
+## Installation password
+For security reasons, on the last page of the installation wizard, you have to input an installation password. This password will be required in case when you will need to re-initialize the installation wizard to modify the configuration parameters.
