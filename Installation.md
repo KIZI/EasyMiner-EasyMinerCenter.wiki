@@ -6,17 +6,30 @@ For installation of the EasyMiner project, you have to follow these steps:
 2. Install and configure **EasyMinerCenter** (available in this repository) with all submodules
 
 ##Instalation requirements
+For using of EasyMinerCenter, you have to meet these conditions:
+* Web server with support of .htaccess and PHP
+ * support for *mod rewrite* is required
+ * PHP 5.3.7 or higher is required
+* MySQL database server with root user account
+ * there will be automatically created separate user accounts and databases for the users of the EasyMiner system
 
-##Instalation setup
+## Instalation setup
+
 1. **Download EasyMinerCenter**
- * It is recommended to [download the latest release](https://github.com/KIZI/EasyMiner-EasyMinerCenter/releases).
- * If you would like to try the latest functionality, you can download and install [the latest release from the thread *master*](https://github.com/KIZI/EasyMiner-EasyMinerCenter). Do not forget to pull down also all submodules (located in the directory **/submodules**)
+ * **Stable release**
+    * It is recommended to [download the latest release](https://github.com/KIZI/EasyMiner-EasyMinerCenter/releases). Unpack the archive file...
+ * **Dev version**
+    * If you would like to try the latest functionality, you can clone and install [the latest release from the thread *master*](https://github.com/KIZI/EasyMiner-EasyMinerCenter). Do not forget to pull down also all submodules. You can use the command:<br /> **git clone --recursive https://github.com/KIZI/EasyMiner-EasyMinerCenter.git**
+    * After the download, you have to initialize composer dependencies (using command **php composer.phar update** in the application directory).
+
 2. **Copy the source codes on the web server and configure user privileges**
- * TODO
-3. **Create and configure MySQL databases**
- * The project requires a MySQL database for the application EasyMinerCenter itself. The SQL dump is available in the directory **/install**
- * **TODO** konfigurace databází pro uživatelská data
-4. **Generate API KEYS for Facebook and Google authentication**
- * **TODO**
-5. **Configure EasyMinerCenter**
- * Configure the application EasyMinerCenter - all configuration parameters, which you have to edit, are saved in the file **/app/config/config.local.neon**. The detail configuration is described on the page [[Configuration]]
+ * You can upload the project into your preffered directory available over internet.
+ * In the application directory, the following subdirectories has to be created and writable for the PHP scripts. We recommend to change the user permissions to these subdirectories to 777.
+    * /log
+    * /temp
+
+3. **Create MySQL database for the application data**
+ * The project requires a MySQL database for the application EasyMinerCenter itself. You have to configure a MySQL database - the installation wizard will require the configuration params.
+
+4. **Run the installation wizard**
+ * Open a web browser and go to the page {APPLICATION_URL}**/install**.
