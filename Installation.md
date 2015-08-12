@@ -32,4 +32,5 @@ For using of EasyMinerCenter, you have to meet these conditions:
  * The project requires a MySQL database for the application EasyMinerCenter itself. You have to configure a MySQL database - the installation wizard will require the configuration params.
 
 4. **Run the installation wizard**
- * Open a web browser and go to the page {APPLICATION_URL}**/install**.
+ * Open a web browser and go to the page: {APPLICATION_URL}**/install**
+ * The wizard is described on a separate page: [[Installation wizard]]
