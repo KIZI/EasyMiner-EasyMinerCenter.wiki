@@ -32,8 +32,8 @@ To support of login using a Google account, you have to register a new Google ap
 
  1. Go to the Google Developers Console: https://console.developers.google.com
  2. Use the link **Create project** and write the new project name.
- 3. Go to the page **APIs & auth -> Consent screen** and write the public project name
+ 3. Go to the page **APIs & auth -> Consent screen** and write the public project name. Optionally, you can also include an application image, contacts, web URL etc.
  4. Go to the page **APIs & auth -> Credentials** and use the link **Create new Client ID**.
    * Application type: **Web application**
    * Authorized redirect URIs: You have to input the redirect URL. The URL should be {APPLICATION_URL}**/em/user/oauth-google**. If necessary, you can also configure more redirect URLs - for example for distribution and testing installation.
-   * Copy the **Client ID** and **Secret Code** to the EasyMinerCenter install wizard.
+ 5. Copy the **Client ID** and **Secret Code** from the page **APIs & auth -> Credentials** to the EasyMinerCenter install wizard.
