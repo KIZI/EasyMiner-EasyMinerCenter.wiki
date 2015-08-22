@@ -1,6 +1,6 @@
 The application EasyMinerCenter includes a web installation wizard. This wizard configures the preferences of the application and it´s features, so you do not have to manually edit any configuration files.
 
-When you finish the [[Installation setup]], you should navigate your web browser to the URL **{APPLICATION_URL}/install**. You should see a graphical user interface of the application. On this page, you can read some notes to the installation wizard steps.
+When you finish the [[Installation setup]], you should navigate your web browser to the URL **{APPLICATION_URL}/install** (where {APPLICATION_URL} is the URL for access to the application root). You should see a graphical user interface of the application. On this page, you can read some notes to the installation wizard steps.
 
 ## Database for the application data
 The application requires to have an access to a MySQL database. For the installation, the database should be empty - to prevent conflicts with other data tables.
