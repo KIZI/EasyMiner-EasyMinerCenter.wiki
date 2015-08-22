@@ -8,11 +8,11 @@ For installation of the EasyMiner project, you have to follow these steps:
 ##Instalation requirements
 For using of EasyMinerCenter, you have to meet these conditions:
 * Web server with support of .htaccess and PHP
- * support for *mod_rewrite* and *mod_headers* is required
+ * Support for *mod_rewrite* and *mod_headers* is required.
  * PHP 5.3.7 or higher is required
- * the configuration of PHP directives and extensions will be checked on the start of the [[Installation-wizard]]
+ * The configuration of PHP directives and extensions will be checked on the start of the [[Installation wizard]]. If you do not know, how to configure it, go to the [[Server configuration|help]].
 * MySQL database server with root user account
- * there will be automatically created separate user accounts and databases for the users of the EasyMiner system
+ * There will be automatically created separate user accounts and databases for the users of the EasyMiner system.
 
 ## Instalation setup
 
