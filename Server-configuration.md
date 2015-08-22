@@ -1,6 +1,8 @@
 On this page, you can find a help for configuration of Apache web server and PHP. If you want to install apache, PHP and MySQL on a linux server, you can use a complex [[installation help for Ubuntu 14.04|Using Ubuntu 14.04]].
 
 ##Apache Configuration
+Remember: **You have to restart the web server service after the configuration modification!**
+###Vhost
 The virtual host (vhost) configuration is saved in the configuration file usually located in the folder **./sites-available/default** in the apache directory (for example */etc/apache2/sites-available/default*). This is a XML file, in which you should find the the section leading to the web root directory (for example to the path */var/www*). In this directory section, there should be the following directives:
 
 ```xml
@@ -11,6 +13,12 @@ The virtual host (vhost) configuration is saved in the configuration file usuall
   allow from all
 </Directory>
 ```
+
+###Required modules
+The application requires the modules **mod_rewrite** and **mod_headers** to be enabled. The lists of available and enabled modules are in the directories *./mods-available* and *./mods-enabled* in the Apache directory.
+
+To enable an available, but currently disabled module, on linux system, you can use the command: "**sudo a2enmod** *module*", for example *sudo a2enmod rewrite*
+
 
 ##PHP Configuration
 PHP configuration is written in the file **php.ini**. The file is usually located in the php directory (in subdirectory apache2). On ubuntu/debian system the default path is */etc/php5/apache2/php.ini*.
