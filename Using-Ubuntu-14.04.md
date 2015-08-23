@@ -107,4 +107,20 @@ Note: If you want to run the application from another directory, you can rename 
 If you want to support user logins using Facebook or Google account, you have to prepare the social networks "applications". Please follow the steps described on the page [[Installation wizard - Social network logins|Installation-wizard#social-network-logins]].
 
 ##5. Install the application EasyMinerCenter
-Open you favorite web browser and load the URL **http://localhost/EasyMiner-EasyMinerCenter/install**.
+Open you favorite web browser and load the URL
+**http://localhost/EasyMiner-EasyMinerCenter/install**.
+
+You should see a graphical installation wizard. This wizard will check the PHP configuration directives and saves the application parameters.
+
+For the installation, you have to change the access permissions to the directory for user images and prepare file for the application configuration. The paths are written relatively to the application root (*/var/www/html/EasyMiner-EasyMinerCenter*).
+```bash
+sudo chmod 777 ./www/images/users
+sudo touch ./app/config/config.local.neon
+sudo chmod 666 ./app/config/config.local.neon
+```
+
+
+Finally, it is suitable to modify the access permisions of the configuration file to read-only access:
+```bash
+sudo chmod 444 ./app/config/config.local.neon
+```
