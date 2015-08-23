@@ -10,7 +10,8 @@ The virtual host (vhost) configuration is saved in the configuration file usuall
   Options Indexes FollowSymLinks MultiViews
   AllowOverride All
   Order allow,deny
-  allow from all
+  Allow from all
+  Require all granted
 </Directory>
 ```
 
