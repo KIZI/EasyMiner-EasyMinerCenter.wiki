@@ -133,6 +133,12 @@ sudo touch ./app/config/config.local.neon
 sudo chmod 666 ./app/config/config.local.neon
 ```
 
+You have to use the installation wizard, each page contains a corresponding description. 
+
+On the appropriate page, you should input the connection details to MySQL database (prepared in the previous phase of the installation).
+
+
+
 
 Finally, it is suitable to modify the access permisions of the configuration file to read-only access:
 ```
