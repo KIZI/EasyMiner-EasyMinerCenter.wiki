@@ -137,8 +137,11 @@ You have to use the installation wizard, each page contains a corresponding desc
 
 On the appropriate page, you should input the connection details to MySQL database (prepared in the previous phase of the installation).
 
+![Main database configuration](https://raw.githubusercontent.com/wiki/KIZI/EasyMiner-EasyMinerCenter/images/mainDatabase.png)
 
+![User databases configuration](https://raw.githubusercontent.com/wiki/KIZI/EasyMiner-EasyMinerCenter/images/mysqlDatabases.png)
 
+![Available backends](https://raw.githubusercontent.com/wiki/KIZI/EasyMiner-EasyMinerCenter/images/backends.png)
 
 Finally, it is suitable to modify the access permisions of the configuration file to read-only access:
 ```
