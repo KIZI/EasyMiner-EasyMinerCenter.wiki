@@ -10,7 +10,7 @@ sudo apt-get install mysql-server
 ```
 During the installation of *mysql-server*, you will be asked to input a password for the user *root*. Please remember it.
 
-### Configure Apache
+### 1.1 Configure Apache
 The web server Apache 2 is configured using files usually located in the apache2 directory, by default **/etc/apache2/sites-enabled/000-default.conf** and **/etc/apache2/apache2.conf**. You have to locate the element *<Directory /var/www/>* and modify its content to:
 ```xml
 <Directory /var/www/>
@@ -33,7 +33,7 @@ Finally, remember to restart the web server:
 sudo service apache2 restart
 ```
 
-### Install required PHP extensions
+### 1.2 Install required PHP extensions
 The application requires some PHP extensions, that are not allowed directly after the plain installation of PHP. The presence of these extensions is checked also on the start of the [[Installation wizard]].
 
 The **extensions curl**, **xsl** and **mysql** can be installed and configured simple by using apt-get commands:
@@ -66,7 +66,7 @@ After the installation of extensions, you have to **restart the server**:
 sudo service apache2 restart
 ```
 
-##2. Prepare MySQL database
+## 2. Prepare MySQL database
 After the installation of the MySQL server, you have to prepare two database users and one empty database. You can access MySQL using the command line interface. For login, you should run the command:
 ```bash
 mysql -u root -p
@@ -83,11 +83,11 @@ Finally, you have to logout from the MySQL server using command:
 ```mysql
 exit
 ```
-##3. Download the application EasyMinerCenter
+## 3. Download the application EasyMinerCenter
 The application **EasyMinerCenter** can be installed in two versions:
-###Stable release
+### 3.A Stable release
 Download [the latest release](https://github.com/KIZI/EasyMiner-EasyMinerCenter/releases) from GitHub and unpack the archive into the web root directory.
-###Dev version
+### 3.B Dev version
 For installation of the latest dev version, you can clone the *thread master* from the GitHub repository.
 
 If you do not have git installed yet, you can install it using:
@@ -117,10 +117,10 @@ sudo php composer.phar update
 
 Note: If you want to run the application from another directory, you can rename the directory **EasyMiner-EasyMinerCenter** by your preferences.
 
-##4. Prepare social logins (optional)
+## 4. Prepare social logins (optional)
 If you want to support user logins using Facebook or Google account, you have to prepare the social networks "applications". Please follow the steps described on the page [[Installation wizard - Social network logins|Installation-wizard#social-network-logins]].
 
-##5. Install the application EasyMinerCenter
+## 5. Install the application EasyMinerCenter
 Open you favorite web browser and load the URL
 **http://localhost/EasyMiner-EasyMinerCenter/install**.
 
