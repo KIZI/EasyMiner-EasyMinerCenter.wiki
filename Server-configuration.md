@@ -3,7 +3,7 @@ On this page, you can find a help for configuration of Apache web server and PHP
 ##Apache Configuration
 Remember: **You have to restart the web server service after the configuration modification!**
 ###Vhost
-The virtual host (vhost) configuration is saved in the configuration file usually located in the folder **./sites-available/default** in the apache directory (for example */etc/apache2/sites-available/default*). This is a XML file, in which you should find the the section leading to the web root directory (for example to the path */var/www*). In this directory section, there should be the following directives:
+The virtual host (vhost) configuration is saved in the configuration file usually located in the folder **./sites-available/** in the apache directory (for example */etc/apache2/sites-available/default*). This is a structured file, in which you should find the the section leading to the web root directory (for example to the path */var/www*). In this directory section, there should be the following directives:
 
 ```xml
 <Directory /var/www/>
