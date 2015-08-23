@@ -67,8 +67,22 @@ sudo service apache2 restart
 ```
 
 ##2. Prepare MySQL database
+After the installation of the MySQL server, you have to prepare two database users and one empty database. You can access MySQL using the command line interface. For login, you should run the command:
+```bash
+mysql -u root -p
+```
+You will be asked for the password for the user "*root*". After the login, you can use the following SQL commands:
+```sql
+GRANT ALL PRIVILEGES ON *.* TO 'emadmin'@'localhost' IDENTIFIED BY 'emadminpassword' WITH GRANT OPTION;
+CREATE DATABASE emcenter;
+GRANT ALL PRIVILEGES ON emcenter.* TO 'emcenter'@'localhost' IDENTIFIED BY 'emcenterpassword';
+```
+These commands prepare one administrator user account *emadmin* and one normal user account *emcenter* with the corresponding database.
 
-
+Finally, you have to logout from the MySQL server using command:
+```mysql
+exit
+```
 ##3. Download the application EasyMinerCenter
 The application **EasyMinerCenter** can be installed in two versions:
 ###Stable release
@@ -113,7 +127,7 @@ Open you favorite web browser and load the URL
 You should see a graphical installation wizard. This wizard will check the PHP configuration directives and saves the application parameters.
 
 For the installation, you have to change the access permissions to the directory for user images and prepare file for the application configuration. The paths are written relatively to the application root (*/var/www/html/EasyMiner-EasyMinerCenter*).
-```bash
+```
 sudo chmod 777 ./www/images/users
 sudo touch ./app/config/config.local.neon
 sudo chmod 666 ./app/config/config.local.neon
@@ -121,6 +135,6 @@ sudo chmod 666 ./app/config/config.local.neon
 
 
 Finally, it is suitable to modify the access permisions of the configuration file to read-only access:
-```bash
+```
 sudo chmod 444 ./app/config/config.local.neon
 ```
