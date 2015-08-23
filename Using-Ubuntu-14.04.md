@@ -11,7 +11,27 @@ sudo apt-get install mysql-server
 During the installation of *mysql-server*, you will be asked to input a password for the user *root*. Please remember it.
 
 ### Configure Apache
+The web server Apache 2 is configured using files usually located in the apache2 directory, by default **/etc/apache2/sites-enabled/000-default.conf** and **/etc/apache2/apache2.conf**. You have to locate the element *<Directory /var/www/>* and modify its content to:
+```xml
+<Directory /var/www/>
+  Options Indexes FollowSymLinks MultiViews
+  AllowOverride All
+  Order allow,deny
+  Allow from all
+  Require all granted
+</Directory>
+```
 
+The application requires the **modules headers** and **rewrite** to be enabled. You can allow them using the following commands:
+```bash
+sudo a2enmod headers
+sudo a2enmod rewrite
+```
+
+Finally, remember to restart the web server:
+```bash
+sudo service apache2 restart
+```
 
 ### Install required PHP extensions
 The application requires some PHP extensions, that are not allowed directly after the plain installation of PHP. The presence of these extensions is checked also on the start of the [[Installation wizard]].
@@ -48,6 +68,7 @@ sudo service apache2 restart
 
 ##2. Prepare MySQL database
 
+
 ##3. Download the application EasyMinerCenter
 The application **EasyMinerCenter** can be installed in two versions:
 ###Stable release
@@ -83,6 +104,7 @@ sudo php composer.phar update
 Note: If you want to run the application from another directory, you can rename the directory **EasyMiner-EasyMinerCenter** by your preferences.
 
 ##4. Prepare social logins (optional)
-If you want to support user logins using Facebook or Google account, you have to prepare the social networks "applications". Please follow the steps described on the page [[Installation wizard - Social network logins|Installation-wizard#social-network-logins]]
+If you want to support user logins using Facebook or Google account, you have to prepare the social networks "applications". Please follow the steps described on the page [[Installation wizard - Social network logins|Installation-wizard#social-network-logins]].
 
 ##5. Install the application EasyMinerCenter
+Open you favorite web browser and load the URL **http://localhost/EasyMiner-EasyMinerCenter/install**.
