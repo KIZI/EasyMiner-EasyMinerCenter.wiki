@@ -1,6 +1,6 @@
 If you want to install EasyMinerCenter on a blank installation of Ubuntu, you can follow the steps described on this page. This help could be usefull also for re-configuration of another linux installation. The installation progress is customized for the latest release of *Ubuntu 14.04 LTS*
 
-##Install Apache, PHP and MySQL
+## 1. Install Apache, PHP and MySQL
 For installation of this "web triade", you can use packages from the standard repositories:
 ```bash
 apt-get update
@@ -10,10 +10,10 @@ sudo apt-get install mysql-server
 ```
 During the installation of *mysql-server*, you will be asked to input a password for the user *root*. Please remember it.
 
-###Configure Apache
+### Configure Apache
 
 
-###Install required PHP extensions
+### Install required PHP extensions
 The application requires some PHP extensions, that are not allowed directly after the plain installation of PHP. The presence of these extensions is checked also on the start of the [[Installation wizard]].
 
 The **extensions curl**, **xsl** and **mysql** can be installed and configured simple by using apt-get commands:
@@ -46,6 +46,43 @@ After the installation of extensions, you have to **restart the server**:
 sudo service apache2 restart
 ```
 
+##2. Prepare MySQL database
 
+##3. Download the application EasyMinerCenter
+The application **EasyMinerCenter** can be installed in two versions:
+###Stable release
+Download [the latest release|https://github.com/KIZI/EasyMiner-EasyMinerCenter/releases] from GitHub and unpack the archive into the web root directory.
+###Dev version
+For installation of the latest dev version, you can clone the *thread master* from the GitHub repository.
 
+If you do not have git installed yet, you can install it using:
+```bash
+sudo apt-get install git
+```
 
+For cloning of the repository, you should switch to the web root directory (by default: **/var/www/html**). In case that you have modified the path to the web root directory, please modify the following commands to the your correct path.
+
+```bash
+cd /var/www/html
+git clone --recursive https://github.com/KIZI/EasyMiner/EasyMinerCenter.git
+```
+
+After the cloning, you have to change the access permisions:
+```bash
+cd EasyMiner-EasyMinerCenter
+sudo chmod -R 777 log
+sudo chmod -R 777 temp
+```
+
+and update the *composer dependencies*. The following commands download composer in the application folder and download all requested PHP packages:
+```php
+php -r "readfile('https://getcomposer.org/installer');" | php
+sudo php composer.phar update
+```
+
+Note: If you want to run the application from another directory, you can rename the directory **EasyMiner-EasyMinerCenter** by your preferences.
+
+##4. Prepare social logins (optional)
+If you want to support user logins using Facebook or Google account, you have to prepare the social networks "applications". Please follow the steps described on the page [Installation wizard - Social network logins|Installation-wizard#social-network-logins]
+
+##5. Install the application EasyMinerCenter
