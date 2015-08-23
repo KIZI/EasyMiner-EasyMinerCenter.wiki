@@ -51,7 +51,7 @@ sudo service apache2 restart
 ##3. Download the application EasyMinerCenter
 The application **EasyMinerCenter** can be installed in two versions:
 ###Stable release
-Download [the latest release|https://github.com/KIZI/EasyMiner-EasyMinerCenter/releases] from GitHub and unpack the archive into the web root directory.
+Download [the latest release](https://github.com/KIZI/EasyMiner-EasyMinerCenter/releases) from GitHub and unpack the archive into the web root directory.
 ###Dev version
 For installation of the latest dev version, you can clone the *thread master* from the GitHub repository.
 
@@ -83,6 +83,6 @@ sudo php composer.phar update
 Note: If you want to run the application from another directory, you can rename the directory **EasyMiner-EasyMinerCenter** by your preferences.
 
 ##4. Prepare social logins (optional)
-If you want to support user logins using Facebook or Google account, you have to prepare the social networks "applications". Please follow the steps described on the page [Installation wizard - Social network logins|Installation-wizard#social-network-logins]
+If you want to support user logins using Facebook or Google account, you have to prepare the social networks "applications". Please follow the steps described on the page [[Installation wizard - Social network logins|Installation-wizard#social-network-logins]]
 
 ##5. Install the application EasyMinerCenter
