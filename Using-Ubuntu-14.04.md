@@ -3,7 +3,7 @@ If you want to install EasyMinerCenter on a blank installation of Ubuntu, you ca
 ## 1. Install Apache, PHP and MySQL
 For installation of this "web triade", you can use packages from the standard repositories:
 ```bash
-apt-get update
+sudo apt-get update
 sudo apt-get install apache2
 sudo apt-get install php5
 sudo apt-get install mysql-server
@@ -111,7 +111,7 @@ sudo chmod -R 777 temp
 
 and update the *composer dependencies*. The following commands download composer in the application folder and download all requested PHP packages:
 ```php
-php -r "readfile('https://getcomposer.org/installer');" | php
+php -r "readfile('https://getcomposer.org/installer');" | sudo php
 sudo php composer.phar update
 ```
 
