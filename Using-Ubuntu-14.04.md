@@ -99,7 +99,7 @@ For cloning of the repository, you should switch to the web root directory (by d
 
 ```bash
 cd /var/www/html
-git clone --recursive https://github.com/KIZI/EasyMiner/EasyMinerCenter.git
+git clone --recursive https://github.com/KIZI/EasyMiner-EasyMinerCenter.git
 ```
 
 After the cloning, you have to change the access permisions:
