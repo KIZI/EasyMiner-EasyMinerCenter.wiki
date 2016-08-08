@@ -30,9 +30,8 @@ API_KEY = ''
 API_URL = 'https://br-dev.lmcloud.vse.cz/easyminercenter/api'
 ```
 
-The included response data are based on the test files:
+The included response data are based on the test file:
 * [loans.csv](./api-example-data/loans.csv)
-* esif.csv
 
 ### Upload data
 EasyMiner supports data saved in a CSV file. Small files can be simply send in the POST request using this API. Big files can be uploaded using the UI or using the uploader in the module Easyminer-Data.
@@ -158,10 +157,10 @@ For solving of a defined task, you have to start it and then check its state, be
 
 ### Read results of data mining task
 #### PMML AssociationModel / GUHA PMML
-EasyMiner supports export of data mining results in the form of a GUHA PMML or in the form of standard PMML model AssociationRules.
+EasyMiner supports export of data mining results in the form of a GUHA PMML or in the form of standard PMML AssociationModel.
 
 ```python
-# export of standardized PMML AssociationRules
+# export of standardized PMML AssociationModel
 r = requests.get(API_URL + '/tasks/' + task_id + '/pmml?model=associationmodel&apiKey=' + API_KEY)
 pmml = r.text
 
@@ -170,12 +169,17 @@ r = requests.get(API_URL + '/tasks/' + task_id + '/pmml?model=guha&apiKey=' + AP
 guha_pmml = r.text
 ```
 
+* [example PMML AssociationModel](./api-example-data/export-association-model.xml)
+* [example GUHA PMML](./api-example-data/export-guha-pmml.xml)
+
 There is available also a visualisation - export in HTML form:
 
 ```python 
 r = requests.get(API_URL + '/tasks/' + task_id + '/html?apiKey=' + API_KEY)
 html = r.text
 ```
+
+* [example HTML (based on GUHA PMML)](./api-example-data/export-html.html)
 
 The transformations are available in the GIT repository [EasyMiner-XML](https://github.com/KIZI/EasyMiner-XML/tree/master/transformations). There are transformations for both of the supported PMML formats.
 
@@ -198,3 +202,5 @@ for rule in rules:
   support = a / (a + b + c + d)
   print(rule['text'] + ' | confidence=' + str(confidence) + ', support=' + str(support))
 ```
+
+* [example output](./api-example-data/export-rules-loans.json)

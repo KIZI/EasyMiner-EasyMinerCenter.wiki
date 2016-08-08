@@ -1,0 +1,2877 @@
+{
+  "task": {
+    "id": 2511,
+    "uuid": "5784bb5b7b93e",
+    "miner": 326,
+    "name": "Test task",
+    "type": "cloud",
+    "state": "solved",
+    "importState": "done",
+    "rulesCount": 318,
+    "rulesOrder": "default"
+  },
+  "rules": [
+    {
+      "id": 1668803,
+      "text": "* → rating(C)",
+      "a": 3627,
+      "b": 2554,
+      "c": 0,
+      "d": 0,
+      "selected": "0"
+    },
+    {
+      "id": 1668804,
+      "text": "district(Liberec) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668805,
+      "text": "salary(9198.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668806,
+      "text": "salary(8561.0) → rating(C)",
+      "a": 63,
+      "b": 18,
+      "c": 3564,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668807,
+      "text": "district(Uherske Hradiste) → rating(C)",
+      "a": 72,
+      "b": 9,
+      "c": 3555,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1668808,
+      "text": "salary(8544.0) → rating(C)",
+      "a": 72,
+      "b": 9,
+      "c": 3555,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1668809,
+      "text": "district(Plzen - jih) → rating(C)",
+      "a": 63,
+      "b": 18,
+      "c": 3564,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668810,
+      "text": "salary(9538.0) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668811,
+      "text": "district(Pardubice) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668812,
+      "text": "age(25.0) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668813,
+      "text": "district(Tachov) → rating(A)",
+      "a": 72,
+      "b": 27,
+      "c": 1755,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668814,
+      "text": "salary(9307.0) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668815,
+      "text": "salary(8930.0) → rating(A)",
+      "a": 72,
+      "b": 27,
+      "c": 1755,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668816,
+      "text": "district(Kromeriz) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668817,
+      "text": "age(28.0) → rating(A)",
+      "a": 63,
+      "b": 36,
+      "c": 1764,
+      "d": 4318,
+      "selected": "0"
+    },
+    {
+      "id": 1668818,
+      "text": "age(57.0) → rating(C)",
+      "a": 72,
+      "b": 27,
+      "c": 3555,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668819,
+      "text": "age(31.0) → rating(C)",
+      "a": 72,
+      "b": 27,
+      "c": 3555,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668820,
+      "text": "salary(8444.0) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668821,
+      "text": "age(39.0) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668822,
+      "text": "district(Kolin) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668823,
+      "text": "salary(8402.0) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668824,
+      "text": "age(22.0) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668825,
+      "text": "district(Svitavy) → rating(C)",
+      "a": 63,
+      "b": 45,
+      "c": 3564,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668826,
+      "text": "salary(8187.0) → rating(C)",
+      "a": 63,
+      "b": 45,
+      "c": 3564,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668827,
+      "text": "district(Prachatice) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668828,
+      "text": "age(63.0) → rating(C)",
+      "a": 63,
+      "b": 46,
+      "c": 3564,
+      "d": 2508,
+      "selected": "0"
+    },
+    {
+      "id": 1668829,
+      "text": "salary(8965.0) → rating(C)",
+      "a": 81,
+      "b": 36,
+      "c": 3546,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668830,
+      "text": "district(Louny) → rating(C)",
+      "a": 81,
+      "b": 36,
+      "c": 3546,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668831,
+      "text": "age(58.0) → rating(C)",
+      "a": 99,
+      "b": 27,
+      "c": 3528,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668832,
+      "text": "age(44.0) → rating(C)",
+      "a": 63,
+      "b": 63,
+      "c": 3564,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668833,
+      "text": "age(45.0) → rating(C)",
+      "a": 90,
+      "b": 36,
+      "c": 3537,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668834,
+      "text": "salary(8369.0) → rating(C)",
+      "a": 90,
+      "b": 36,
+      "c": 3537,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668835,
+      "text": "age(33.0) → rating(C)",
+      "a": 72,
+      "b": 54,
+      "c": 3555,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668836,
+      "text": "age(54.0) → rating(C)",
+      "a": 63,
+      "b": 63,
+      "c": 3564,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668837,
+      "text": "age(53.0) → rating(C)",
+      "a": 81,
+      "b": 48,
+      "c": 3546,
+      "d": 2506,
+      "selected": "0"
+    },
+    {
+      "id": 1668838,
+      "text": "district(Usti nad Orlici) → rating(C)",
+      "a": 90,
+      "b": 45,
+      "c": 3537,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668839,
+      "text": "age(40.0) → rating(C)",
+      "a": 99,
+      "b": 36,
+      "c": 3528,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668840,
+      "text": "age(27.0) → rating(C)",
+      "a": 99,
+      "b": 36,
+      "c": 3528,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668841,
+      "text": "salary(8363.0) → rating(C)",
+      "a": 90,
+      "b": 45,
+      "c": 3537,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668842,
+      "text": "age(20.0) → rating(C)",
+      "a": 81,
+      "b": 54,
+      "c": 3546,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668843,
+      "text": "salary(8994.0) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668844,
+      "text": "district(Olomouc) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668845,
+      "text": "district(Frydek - Mistek) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668846,
+      "text": "salary(9893.0) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668847,
+      "text": "age(50.0) → rating(C)",
+      "a": 99,
+      "b": 36,
+      "c": 3528,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668848,
+      "text": "age(52.0) → rating(C)",
+      "a": 81,
+      "b": 54,
+      "c": 3546,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668849,
+      "text": "age(48.0) → rating(C)",
+      "a": 81,
+      "b": 55,
+      "c": 3546,
+      "d": 2499,
+      "selected": "0"
+    },
+    {
+      "id": 1668850,
+      "text": "district(Zlin) → rating(C)",
+      "a": 90,
+      "b": 54,
+      "c": 3537,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668851,
+      "text": "salary(9624.0) → rating(C)",
+      "a": 90,
+      "b": 54,
+      "c": 3537,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668852,
+      "text": "age(56.0) → rating(C)",
+      "a": 99,
+      "b": 45,
+      "c": 3528,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668853,
+      "text": "age(35.0) → rating(C)",
+      "a": 81,
+      "b": 63,
+      "c": 3546,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668854,
+      "text": "age(47.0) → rating(C)",
+      "a": 126,
+      "b": 27,
+      "c": 3501,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668855,
+      "text": "age(51.0) → rating(C)",
+      "a": 99,
+      "b": 54,
+      "c": 3528,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668856,
+      "text": "age(34.0) → rating(C)",
+      "a": 135,
+      "b": 27,
+      "c": 3492,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668857,
+      "text": "age(61.0) → rating(C)",
+      "a": 81,
+      "b": 81,
+      "c": 3546,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1668858,
+      "text": "age(24.0) → rating(A)",
+      "a": 81,
+      "b": 81,
+      "c": 1746,
+      "d": 4273,
+      "selected": "0"
+    },
+    {
+      "id": 1668859,
+      "text": "age(32.0) → rating(A)",
+      "a": 81,
+      "b": 81,
+      "c": 1746,
+      "d": 4273,
+      "selected": "0"
+    },
+    {
+      "id": 1668860,
+      "text": "age(21.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668861,
+      "text": "age(49.0) → rating(C)",
+      "a": 108,
+      "b": 54,
+      "c": 3519,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668862,
+      "text": "age(30.0) → rating(C)",
+      "a": 99,
+      "b": 72,
+      "c": 3528,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668863,
+      "text": "salary(10673.0) → rating(C)",
+      "a": 99,
+      "b": 81,
+      "c": 3528,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1668864,
+      "text": "district(Ostrava - mesto) → rating(C)",
+      "a": 99,
+      "b": 81,
+      "c": 3528,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1668865,
+      "text": "age(42.0) → rating(C)",
+      "a": 108,
+      "b": 72,
+      "c": 3519,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668866,
+      "text": "age(60.0) → rating(A)",
+      "a": 108,
+      "b": 90,
+      "c": 1719,
+      "d": 4264,
+      "selected": "0"
+    },
+    {
+      "id": 1668867,
+      "text": "salary(9897.0) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668868,
+      "text": "age(36.0) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668869,
+      "text": "district(Brno) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668870,
+      "text": "age(29.0) → rating(C)",
+      "a": 153,
+      "b": 76,
+      "c": 3474,
+      "d": 2478,
+      "selected": "0"
+    },
+    {
+      "id": 1668871,
+      "text": "district(Praha) → rating(C)",
+      "a": 396,
+      "b": 315,
+      "c": 3231,
+      "d": 2239,
+      "selected": "0"
+    },
+    {
+      "id": 1668872,
+      "text": "salary(12541.0) → rating(C)",
+      "a": 396,
+      "b": 315,
+      "c": 3231,
+      "d": 2239,
+      "selected": "0"
+    },
+    {
+      "id": 1668873,
+      "text": "payments(2500.0) → rating(A)",
+      "a": 837,
+      "b": 344,
+      "c": 990,
+      "d": 4010,
+      "selected": "0"
+    },
+    {
+      "id": 1668874,
+      "text": "duration(12.0) → rating(A)",
+      "a": 837,
+      "b": 344,
+      "c": 990,
+      "d": 4010,
+      "selected": "0"
+    },
+    {
+      "id": 1668875,
+      "text": "payments(833.0) → rating(C)",
+      "a": 747,
+      "b": 447,
+      "c": 2880,
+      "d": 2107,
+      "selected": "0"
+    },
+    {
+      "id": 1668876,
+      "text": "duration(36.0) → rating(C)",
+      "a": 747,
+      "b": 447,
+      "c": 2880,
+      "d": 2107,
+      "selected": "0"
+    },
+    {
+      "id": 1668877,
+      "text": "payments(625.0) → rating(C)",
+      "a": 999,
+      "b": 253,
+      "c": 2628,
+      "d": 2301,
+      "selected": "0"
+    },
+    {
+      "id": 1668878,
+      "text": "duration(48.0) → rating(C)",
+      "a": 999,
+      "b": 253,
+      "c": 2628,
+      "d": 2301,
+      "selected": "0"
+    },
+    {
+      "id": 1668879,
+      "text": "payments(500.0) → rating(C)",
+      "a": 1125,
+      "b": 186,
+      "c": 2502,
+      "d": 2368,
+      "selected": "0"
+    },
+    {
+      "id": 1668880,
+      "text": "duration(60.0) → rating(C)",
+      "a": 1125,
+      "b": 186,
+      "c": 2502,
+      "d": 2368,
+      "selected": "0"
+    },
+    {
+      "id": 1668881,
+      "text": "amount(30000.0) → rating(C)",
+      "a": 3627,
+      "b": 2554,
+      "c": 0,
+      "d": 0,
+      "selected": "0"
+    },
+    {
+      "id": 1668882,
+      "text": "salary(9198.0) & district(Liberec) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668883,
+      "text": "amount(30000.0) & district(Liberec) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668884,
+      "text": "amount(30000.0) & salary(9198.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668885,
+      "text": "salary(8561.0) & district(Plzen - jih) → rating(C)",
+      "a": 63,
+      "b": 18,
+      "c": 3564,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668886,
+      "text": "amount(30000.0) & salary(8561.0) → rating(C)",
+      "a": 63,
+      "b": 18,
+      "c": 3564,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668887,
+      "text": "salary(8544.0) & district(Uherske Hradiste) → rating(C)",
+      "a": 72,
+      "b": 9,
+      "c": 3555,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1668888,
+      "text": "amount(30000.0) & district(Uherske Hradiste) → rating(C)",
+      "a": 72,
+      "b": 9,
+      "c": 3555,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1668889,
+      "text": "amount(30000.0) & salary(8544.0) → rating(C)",
+      "a": 72,
+      "b": 9,
+      "c": 3555,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1668890,
+      "text": "amount(30000.0) & district(Plzen - jih) → rating(C)",
+      "a": 63,
+      "b": 18,
+      "c": 3564,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668891,
+      "text": "salary(9538.0) & district(Pardubice) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668892,
+      "text": "amount(30000.0) & salary(9538.0) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668893,
+      "text": "amount(30000.0) & district(Pardubice) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668894,
+      "text": "amount(30000.0) & age(25.0) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668895,
+      "text": "salary(8930.0) & district(Tachov) → rating(A)",
+      "a": 72,
+      "b": 27,
+      "c": 1755,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668896,
+      "text": "amount(30000.0) & district(Tachov) → rating(A)",
+      "a": 72,
+      "b": 27,
+      "c": 1755,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668897,
+      "text": "salary(9307.0) & district(Kolin) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668898,
+      "text": "amount(30000.0) & salary(9307.0) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668899,
+      "text": "amount(30000.0) & salary(8930.0) → rating(A)",
+      "a": 72,
+      "b": 27,
+      "c": 1755,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668900,
+      "text": "salary(8444.0) & district(Kromeriz) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668901,
+      "text": "amount(30000.0) & district(Kromeriz) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668902,
+      "text": "amount(30000.0) & age(28.0) → rating(A)",
+      "a": 63,
+      "b": 36,
+      "c": 1764,
+      "d": 4318,
+      "selected": "0"
+    },
+    {
+      "id": 1668903,
+      "text": "amount(30000.0) & age(57.0) → rating(C)",
+      "a": 72,
+      "b": 27,
+      "c": 3555,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668904,
+      "text": "amount(30000.0) & age(31.0) → rating(C)",
+      "a": 72,
+      "b": 27,
+      "c": 3555,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668905,
+      "text": "amount(30000.0) & salary(8444.0) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668906,
+      "text": "amount(30000.0) & age(39.0) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668907,
+      "text": "amount(30000.0) & district(Kolin) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668908,
+      "text": "salary(8402.0) & district(Prachatice) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668909,
+      "text": "amount(30000.0) & salary(8402.0) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668910,
+      "text": "amount(30000.0) & age(22.0) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668911,
+      "text": "salary(8187.0) & district(Svitavy) → rating(C)",
+      "a": 63,
+      "b": 45,
+      "c": 3564,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668912,
+      "text": "amount(30000.0) & district(Svitavy) → rating(C)",
+      "a": 63,
+      "b": 45,
+      "c": 3564,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668913,
+      "text": "amount(30000.0) & salary(8187.0) → rating(C)",
+      "a": 63,
+      "b": 45,
+      "c": 3564,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668914,
+      "text": "amount(30000.0) & district(Prachatice) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668915,
+      "text": "amount(30000.0) & age(63.0) → rating(C)",
+      "a": 63,
+      "b": 46,
+      "c": 3564,
+      "d": 2508,
+      "selected": "0"
+    },
+    {
+      "id": 1668916,
+      "text": "salary(8965.0) & district(Louny) → rating(C)",
+      "a": 81,
+      "b": 36,
+      "c": 3546,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668917,
+      "text": "amount(30000.0) & salary(8965.0) → rating(C)",
+      "a": 81,
+      "b": 36,
+      "c": 3546,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668918,
+      "text": "amount(30000.0) & district(Louny) → rating(C)",
+      "a": 81,
+      "b": 36,
+      "c": 3546,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668919,
+      "text": "amount(30000.0) & age(58.0) → rating(C)",
+      "a": 99,
+      "b": 27,
+      "c": 3528,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668920,
+      "text": "amount(30000.0) & age(44.0) → rating(C)",
+      "a": 63,
+      "b": 63,
+      "c": 3564,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668921,
+      "text": "amount(30000.0) & age(45.0) → rating(C)",
+      "a": 90,
+      "b": 36,
+      "c": 3537,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668922,
+      "text": "amount(30000.0) & salary(8369.0) → rating(C)",
+      "a": 90,
+      "b": 36,
+      "c": 3537,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668923,
+      "text": "amount(30000.0) & age(33.0) → rating(C)",
+      "a": 72,
+      "b": 54,
+      "c": 3555,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668924,
+      "text": "amount(30000.0) & age(54.0) → rating(C)",
+      "a": 63,
+      "b": 63,
+      "c": 3564,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668925,
+      "text": "amount(30000.0) & age(53.0) → rating(C)",
+      "a": 81,
+      "b": 48,
+      "c": 3546,
+      "d": 2506,
+      "selected": "0"
+    },
+    {
+      "id": 1668926,
+      "text": "salary(8363.0) & district(Usti nad Orlici) → rating(C)",
+      "a": 90,
+      "b": 45,
+      "c": 3537,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668927,
+      "text": "amount(30000.0) & district(Usti nad Orlici) → rating(C)",
+      "a": 90,
+      "b": 45,
+      "c": 3537,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668928,
+      "text": "amount(30000.0) & age(40.0) → rating(C)",
+      "a": 99,
+      "b": 36,
+      "c": 3528,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668929,
+      "text": "amount(30000.0) & age(27.0) → rating(C)",
+      "a": 99,
+      "b": 36,
+      "c": 3528,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668930,
+      "text": "amount(30000.0) & salary(8363.0) → rating(C)",
+      "a": 90,
+      "b": 45,
+      "c": 3537,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668931,
+      "text": "amount(30000.0) & age(20.0) → rating(C)",
+      "a": 81,
+      "b": 54,
+      "c": 3546,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668932,
+      "text": "salary(8994.0) & district(Olomouc) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668933,
+      "text": "amount(30000.0) & salary(8994.0) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668934,
+      "text": "amount(30000.0) & district(Olomouc) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668935,
+      "text": "salary(9893.0) & district(Frydek - Mistek) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668936,
+      "text": "amount(30000.0) & district(Frydek - Mistek) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668937,
+      "text": "amount(30000.0) & salary(9893.0) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668938,
+      "text": "amount(30000.0) & age(50.0) → rating(C)",
+      "a": 99,
+      "b": 36,
+      "c": 3528,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1668939,
+      "text": "amount(30000.0) & age(52.0) → rating(C)",
+      "a": 81,
+      "b": 54,
+      "c": 3546,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668940,
+      "text": "amount(30000.0) & age(48.0) → rating(C)",
+      "a": 81,
+      "b": 55,
+      "c": 3546,
+      "d": 2499,
+      "selected": "0"
+    },
+    {
+      "id": 1668941,
+      "text": "salary(9624.0) & district(Zlin) → rating(C)",
+      "a": 90,
+      "b": 54,
+      "c": 3537,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668942,
+      "text": "amount(30000.0) & district(Zlin) → rating(C)",
+      "a": 90,
+      "b": 54,
+      "c": 3537,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668943,
+      "text": "amount(30000.0) & salary(9624.0) → rating(C)",
+      "a": 90,
+      "b": 54,
+      "c": 3537,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668944,
+      "text": "amount(30000.0) & age(56.0) → rating(C)",
+      "a": 99,
+      "b": 45,
+      "c": 3528,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668945,
+      "text": "amount(30000.0) & age(35.0) → rating(C)",
+      "a": 81,
+      "b": 63,
+      "c": 3546,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1668946,
+      "text": "amount(30000.0) & age(47.0) → rating(C)",
+      "a": 126,
+      "b": 27,
+      "c": 3501,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668947,
+      "text": "payments(500.0) & age(51.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668948,
+      "text": "duration(60.0) & age(51.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668949,
+      "text": "amount(30000.0) & age(51.0) → rating(C)",
+      "a": 99,
+      "b": 54,
+      "c": 3528,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668950,
+      "text": "amount(30000.0) & age(34.0) → rating(C)",
+      "a": 135,
+      "b": 27,
+      "c": 3492,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668951,
+      "text": "amount(30000.0) & age(61.0) → rating(C)",
+      "a": 81,
+      "b": 81,
+      "c": 3546,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1668952,
+      "text": "amount(30000.0) & age(24.0) → rating(A)",
+      "a": 81,
+      "b": 81,
+      "c": 1746,
+      "d": 4273,
+      "selected": "0"
+    },
+    {
+      "id": 1668953,
+      "text": "amount(30000.0) & age(32.0) → rating(A)",
+      "a": 81,
+      "b": 81,
+      "c": 1746,
+      "d": 4273,
+      "selected": "0"
+    },
+    {
+      "id": 1668954,
+      "text": "amount(30000.0) & age(21.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668955,
+      "text": "payments(500.0) & age(49.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668956,
+      "text": "duration(60.0) & age(49.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1668957,
+      "text": "amount(30000.0) & age(49.0) → rating(C)",
+      "a": 108,
+      "b": 54,
+      "c": 3519,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1668958,
+      "text": "amount(30000.0) & age(30.0) → rating(C)",
+      "a": 99,
+      "b": 72,
+      "c": 3528,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668959,
+      "text": "salary(10673.0) & district(Ostrava - mesto) → rating(C)",
+      "a": 99,
+      "b": 81,
+      "c": 3528,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1668960,
+      "text": "amount(30000.0) & salary(10673.0) → rating(C)",
+      "a": 99,
+      "b": 81,
+      "c": 3528,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1668961,
+      "text": "amount(30000.0) & district(Ostrava - mesto) → rating(C)",
+      "a": 99,
+      "b": 81,
+      "c": 3528,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1668962,
+      "text": "amount(30000.0) & age(42.0) → rating(C)",
+      "a": 108,
+      "b": 72,
+      "c": 3519,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668963,
+      "text": "payments(2500.0) & age(60.0) → rating(A)",
+      "a": 63,
+      "b": 0,
+      "c": 1764,
+      "d": 4354,
+      "selected": "0"
+    },
+    {
+      "id": 1668964,
+      "text": "duration(12.0) & age(60.0) → rating(A)",
+      "a": 63,
+      "b": 0,
+      "c": 1764,
+      "d": 4354,
+      "selected": "0"
+    },
+    {
+      "id": 1668965,
+      "text": "amount(30000.0) & age(60.0) → rating(A)",
+      "a": 108,
+      "b": 90,
+      "c": 1719,
+      "d": 4264,
+      "selected": "0"
+    },
+    {
+      "id": 1668966,
+      "text": "salary(9897.0) & district(Brno) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668967,
+      "text": "amount(30000.0) & salary(9897.0) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668968,
+      "text": "payments(833.0) & age(36.0) → rating(C)",
+      "a": 63,
+      "b": 9,
+      "c": 3564,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1668969,
+      "text": "duration(36.0) & age(36.0) → rating(C)",
+      "a": 63,
+      "b": 9,
+      "c": 3564,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1668970,
+      "text": "amount(30000.0) & age(36.0) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668971,
+      "text": "amount(30000.0) & district(Brno) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1668972,
+      "text": "payments(2500.0) & salary(10177.0) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1668973,
+      "text": "duration(12.0) & salary(10177.0) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1668974,
+      "text": "payments(2500.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1668975,
+      "text": "duration(12.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1668976,
+      "text": "payments(833.0) & age(29.0) → rating(C)",
+      "a": 72,
+      "b": 43,
+      "c": 3555,
+      "d": 2511,
+      "selected": "0"
+    },
+    {
+      "id": 1668977,
+      "text": "duration(36.0) & age(29.0) → rating(C)",
+      "a": 72,
+      "b": 43,
+      "c": 3555,
+      "d": 2511,
+      "selected": "0"
+    },
+    {
+      "id": 1668978,
+      "text": "amount(30000.0) & age(29.0) → rating(C)",
+      "a": 153,
+      "b": 76,
+      "c": 3474,
+      "d": 2478,
+      "selected": "0"
+    },
+    {
+      "id": 1668979,
+      "text": "salary(12541.0) & district(Praha) → rating(C)",
+      "a": 396,
+      "b": 315,
+      "c": 3231,
+      "d": 2239,
+      "selected": "0"
+    },
+    {
+      "id": 1668980,
+      "text": "payments(2500.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668981,
+      "text": "duration(12.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668982,
+      "text": "payments(833.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668983,
+      "text": "duration(36.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668984,
+      "text": "payments(625.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668985,
+      "text": "duration(48.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668986,
+      "text": "payments(500.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668987,
+      "text": "duration(60.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668988,
+      "text": "amount(30000.0) & district(Praha) → rating(C)",
+      "a": 396,
+      "b": 315,
+      "c": 3231,
+      "d": 2239,
+      "selected": "0"
+    },
+    {
+      "id": 1668989,
+      "text": "payments(2500.0) & salary(12541.0) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668990,
+      "text": "duration(12.0) & salary(12541.0) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1668991,
+      "text": "payments(833.0) & salary(12541.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668992,
+      "text": "duration(36.0) & salary(12541.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1668993,
+      "text": "payments(625.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668994,
+      "text": "duration(48.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1668995,
+      "text": "payments(500.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668996,
+      "text": "duration(60.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1668997,
+      "text": "amount(30000.0) & salary(12541.0) → rating(C)",
+      "a": 396,
+      "b": 315,
+      "c": 3231,
+      "d": 2239,
+      "selected": "0"
+    },
+    {
+      "id": 1668998,
+      "text": "payments(2500.0) & duration(12.0) → rating(A)",
+      "a": 837,
+      "b": 344,
+      "c": 990,
+      "d": 4010,
+      "selected": "0"
+    },
+    {
+      "id": 1668999,
+      "text": "amount(30000.0) & payments(2500.0) → rating(A)",
+      "a": 837,
+      "b": 344,
+      "c": 990,
+      "d": 4010,
+      "selected": "0"
+    },
+    {
+      "id": 1669000,
+      "text": "amount(30000.0) & duration(12.0) → rating(A)",
+      "a": 837,
+      "b": 344,
+      "c": 990,
+      "d": 4010,
+      "selected": "0"
+    },
+    {
+      "id": 1669001,
+      "text": "payments(833.0) & duration(36.0) → rating(C)",
+      "a": 747,
+      "b": 447,
+      "c": 2880,
+      "d": 2107,
+      "selected": "0"
+    },
+    {
+      "id": 1669002,
+      "text": "amount(30000.0) & payments(833.0) → rating(C)",
+      "a": 747,
+      "b": 447,
+      "c": 2880,
+      "d": 2107,
+      "selected": "0"
+    },
+    {
+      "id": 1669003,
+      "text": "amount(30000.0) & duration(36.0) → rating(C)",
+      "a": 747,
+      "b": 447,
+      "c": 2880,
+      "d": 2107,
+      "selected": "0"
+    },
+    {
+      "id": 1669004,
+      "text": "payments(625.0) & duration(48.0) → rating(C)",
+      "a": 999,
+      "b": 253,
+      "c": 2628,
+      "d": 2301,
+      "selected": "0"
+    },
+    {
+      "id": 1669005,
+      "text": "amount(30000.0) & payments(625.0) → rating(C)",
+      "a": 999,
+      "b": 253,
+      "c": 2628,
+      "d": 2301,
+      "selected": "0"
+    },
+    {
+      "id": 1669006,
+      "text": "amount(30000.0) & duration(48.0) → rating(C)",
+      "a": 999,
+      "b": 253,
+      "c": 2628,
+      "d": 2301,
+      "selected": "0"
+    },
+    {
+      "id": 1669007,
+      "text": "payments(500.0) & duration(60.0) → rating(C)",
+      "a": 1125,
+      "b": 186,
+      "c": 2502,
+      "d": 2368,
+      "selected": "0"
+    },
+    {
+      "id": 1669008,
+      "text": "amount(30000.0) & payments(500.0) → rating(C)",
+      "a": 1125,
+      "b": 186,
+      "c": 2502,
+      "d": 2368,
+      "selected": "0"
+    },
+    {
+      "id": 1669009,
+      "text": "amount(30000.0) & duration(60.0) → rating(C)",
+      "a": 1125,
+      "b": 186,
+      "c": 2502,
+      "d": 2368,
+      "selected": "0"
+    },
+    {
+      "id": 1669010,
+      "text": "amount(30000.0) & salary(9198.0) & district(Liberec) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669011,
+      "text": "amount(30000.0) & salary(8561.0) & district(Plzen - jih) → rating(C)",
+      "a": 63,
+      "b": 18,
+      "c": 3564,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669012,
+      "text": "amount(30000.0) & salary(8544.0) & district(Uherske Hradiste) → rating(C)",
+      "a": 72,
+      "b": 9,
+      "c": 3555,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1669013,
+      "text": "amount(30000.0) & salary(9538.0) & district(Pardubice) → rating(C)",
+      "a": 72,
+      "b": 18,
+      "c": 3555,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669014,
+      "text": "amount(30000.0) & salary(8930.0) & district(Tachov) → rating(A)",
+      "a": 72,
+      "b": 27,
+      "c": 1755,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669015,
+      "text": "amount(30000.0) & salary(9307.0) & district(Kolin) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1669016,
+      "text": "amount(30000.0) & salary(8444.0) & district(Kromeriz) → rating(C)",
+      "a": 63,
+      "b": 36,
+      "c": 3564,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1669017,
+      "text": "amount(30000.0) & salary(8402.0) & district(Prachatice) → rating(C)",
+      "a": 72,
+      "b": 36,
+      "c": 3555,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1669018,
+      "text": "amount(30000.0) & salary(8187.0) & district(Svitavy) → rating(C)",
+      "a": 63,
+      "b": 45,
+      "c": 3564,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669019,
+      "text": "amount(30000.0) & salary(8965.0) & district(Louny) → rating(C)",
+      "a": 81,
+      "b": 36,
+      "c": 3546,
+      "d": 2518,
+      "selected": "0"
+    },
+    {
+      "id": 1669020,
+      "text": "amount(30000.0) & salary(8363.0) & district(Usti nad Orlici) → rating(C)",
+      "a": 90,
+      "b": 45,
+      "c": 3537,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669021,
+      "text": "amount(30000.0) & salary(8994.0) & district(Olomouc) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1669022,
+      "text": "amount(30000.0) & salary(9893.0) & district(Frydek - Mistek) → rating(C)",
+      "a": 72,
+      "b": 63,
+      "c": 3555,
+      "d": 2491,
+      "selected": "0"
+    },
+    {
+      "id": 1669023,
+      "text": "amount(30000.0) & salary(9624.0) & district(Zlin) → rating(C)",
+      "a": 90,
+      "b": 54,
+      "c": 3537,
+      "d": 2500,
+      "selected": "0"
+    },
+    {
+      "id": 1669024,
+      "text": "payments(500.0) & duration(60.0) & age(51.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669025,
+      "text": "amount(30000.0) & payments(500.0) & age(51.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669026,
+      "text": "amount(30000.0) & duration(60.0) & age(51.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669027,
+      "text": "payments(500.0) & duration(60.0) & age(49.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669028,
+      "text": "amount(30000.0) & payments(500.0) & age(49.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669029,
+      "text": "amount(30000.0) & duration(60.0) & age(49.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669030,
+      "text": "amount(30000.0) & salary(10673.0) & district(Ostrava - mesto) → rating(C)",
+      "a": 99,
+      "b": 81,
+      "c": 3528,
+      "d": 2473,
+      "selected": "0"
+    },
+    {
+      "id": 1669031,
+      "text": "payments(2500.0) & duration(12.0) & age(60.0) → rating(A)",
+      "a": 63,
+      "b": 0,
+      "c": 1764,
+      "d": 4354,
+      "selected": "0"
+    },
+    {
+      "id": 1669032,
+      "text": "amount(30000.0) & payments(2500.0) & age(60.0) → rating(A)",
+      "a": 63,
+      "b": 0,
+      "c": 1764,
+      "d": 4354,
+      "selected": "0"
+    },
+    {
+      "id": 1669033,
+      "text": "amount(30000.0) & duration(12.0) & age(60.0) → rating(A)",
+      "a": 63,
+      "b": 0,
+      "c": 1764,
+      "d": 4354,
+      "selected": "0"
+    },
+    {
+      "id": 1669034,
+      "text": "amount(30000.0) & salary(9897.0) & district(Brno) → rating(C)",
+      "a": 135,
+      "b": 72,
+      "c": 3492,
+      "d": 2482,
+      "selected": "0"
+    },
+    {
+      "id": 1669035,
+      "text": "payments(833.0) & duration(36.0) & age(36.0) → rating(C)",
+      "a": 63,
+      "b": 9,
+      "c": 3564,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1669036,
+      "text": "amount(30000.0) & payments(833.0) & age(36.0) → rating(C)",
+      "a": 63,
+      "b": 9,
+      "c": 3564,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1669037,
+      "text": "amount(30000.0) & duration(36.0) & age(36.0) → rating(C)",
+      "a": 63,
+      "b": 9,
+      "c": 3564,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1669038,
+      "text": "payments(2500.0) & salary(10177.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669039,
+      "text": "duration(12.0) & salary(10177.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669040,
+      "text": "payments(2500.0) & duration(12.0) & salary(10177.0) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669041,
+      "text": "amount(30000.0) & payments(2500.0) & salary(10177.0) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669042,
+      "text": "amount(30000.0) & duration(12.0) & salary(10177.0) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669043,
+      "text": "payments(2500.0) & duration(12.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669044,
+      "text": "amount(30000.0) & payments(2500.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669045,
+      "text": "amount(30000.0) & duration(12.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669046,
+      "text": "payments(833.0) & duration(36.0) & age(29.0) → rating(C)",
+      "a": 72,
+      "b": 43,
+      "c": 3555,
+      "d": 2511,
+      "selected": "0"
+    },
+    {
+      "id": 1669047,
+      "text": "amount(30000.0) & payments(833.0) & age(29.0) → rating(C)",
+      "a": 72,
+      "b": 43,
+      "c": 3555,
+      "d": 2511,
+      "selected": "0"
+    },
+    {
+      "id": 1669048,
+      "text": "amount(30000.0) & duration(36.0) & age(29.0) → rating(C)",
+      "a": 72,
+      "b": 43,
+      "c": 3555,
+      "d": 2511,
+      "selected": "0"
+    },
+    {
+      "id": 1669049,
+      "text": "payments(2500.0) & salary(12541.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669050,
+      "text": "duration(12.0) & salary(12541.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669051,
+      "text": "payments(833.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669052,
+      "text": "duration(36.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669053,
+      "text": "payments(625.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669054,
+      "text": "duration(48.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669055,
+      "text": "payments(500.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669056,
+      "text": "duration(60.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669057,
+      "text": "amount(30000.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 396,
+      "b": 315,
+      "c": 3231,
+      "d": 2239,
+      "selected": "0"
+    },
+    {
+      "id": 1669058,
+      "text": "payments(2500.0) & duration(12.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669059,
+      "text": "amount(30000.0) & payments(2500.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669060,
+      "text": "amount(30000.0) & duration(12.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669061,
+      "text": "payments(833.0) & duration(36.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669062,
+      "text": "amount(30000.0) & payments(833.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669063,
+      "text": "amount(30000.0) & duration(36.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669064,
+      "text": "payments(625.0) & duration(48.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669065,
+      "text": "amount(30000.0) & payments(625.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669066,
+      "text": "amount(30000.0) & duration(48.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669067,
+      "text": "payments(500.0) & duration(60.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669068,
+      "text": "amount(30000.0) & payments(500.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669069,
+      "text": "amount(30000.0) & duration(60.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669070,
+      "text": "payments(2500.0) & duration(12.0) & salary(12541.0) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669071,
+      "text": "amount(30000.0) & payments(2500.0) & salary(12541.0) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669072,
+      "text": "amount(30000.0) & duration(12.0) & salary(12541.0) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669073,
+      "text": "payments(833.0) & duration(36.0) & salary(12541.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669074,
+      "text": "amount(30000.0) & payments(833.0) & salary(12541.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669075,
+      "text": "amount(30000.0) & duration(36.0) & salary(12541.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669076,
+      "text": "payments(625.0) & duration(48.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669077,
+      "text": "amount(30000.0) & payments(625.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669078,
+      "text": "amount(30000.0) & duration(48.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669079,
+      "text": "payments(500.0) & duration(60.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669080,
+      "text": "amount(30000.0) & payments(500.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669081,
+      "text": "amount(30000.0) & duration(60.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669082,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) → rating(A)",
+      "a": 837,
+      "b": 344,
+      "c": 990,
+      "d": 4010,
+      "selected": "0"
+    },
+    {
+      "id": 1669083,
+      "text": "amount(30000.0) & payments(833.0) & duration(36.0) → rating(C)",
+      "a": 747,
+      "b": 447,
+      "c": 2880,
+      "d": 2107,
+      "selected": "0"
+    },
+    {
+      "id": 1669084,
+      "text": "amount(30000.0) & payments(625.0) & duration(48.0) → rating(C)",
+      "a": 999,
+      "b": 253,
+      "c": 2628,
+      "d": 2301,
+      "selected": "0"
+    },
+    {
+      "id": 1669085,
+      "text": "amount(30000.0) & payments(500.0) & duration(60.0) → rating(C)",
+      "a": 1125,
+      "b": 186,
+      "c": 2502,
+      "d": 2368,
+      "selected": "0"
+    },
+    {
+      "id": 1669086,
+      "text": "amount(30000.0) & payments(500.0) & duration(60.0) & age(51.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669087,
+      "text": "amount(30000.0) & payments(500.0) & duration(60.0) & age(49.0) → rating(C)",
+      "a": 63,
+      "b": 0,
+      "c": 3564,
+      "d": 2554,
+      "selected": "0"
+    },
+    {
+      "id": 1669088,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) & age(60.0) → rating(A)",
+      "a": 63,
+      "b": 0,
+      "c": 1764,
+      "d": 4354,
+      "selected": "0"
+    },
+    {
+      "id": 1669089,
+      "text": "amount(30000.0) & payments(833.0) & duration(36.0) & age(36.0) → rating(C)",
+      "a": 63,
+      "b": 9,
+      "c": 3564,
+      "d": 2545,
+      "selected": "0"
+    },
+    {
+      "id": 1669090,
+      "text": "payments(2500.0) & duration(12.0) & salary(10177.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669091,
+      "text": "amount(30000.0) & payments(2500.0) & salary(10177.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669092,
+      "text": "amount(30000.0) & duration(12.0) & salary(10177.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669093,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) & salary(10177.0) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669094,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669095,
+      "text": "amount(30000.0) & payments(833.0) & duration(36.0) & age(29.0) → rating(C)",
+      "a": 72,
+      "b": 43,
+      "c": 3555,
+      "d": 2511,
+      "selected": "0"
+    },
+    {
+      "id": 1669096,
+      "text": "payments(2500.0) & duration(12.0) & salary(12541.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669097,
+      "text": "amount(30000.0) & payments(2500.0) & salary(12541.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669098,
+      "text": "amount(30000.0) & duration(12.0) & salary(12541.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669099,
+      "text": "payments(833.0) & duration(36.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669100,
+      "text": "amount(30000.0) & payments(833.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669101,
+      "text": "amount(30000.0) & duration(36.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669102,
+      "text": "payments(625.0) & duration(48.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669103,
+      "text": "amount(30000.0) & payments(625.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669104,
+      "text": "amount(30000.0) & duration(48.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669105,
+      "text": "payments(500.0) & duration(60.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669106,
+      "text": "amount(30000.0) & payments(500.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669107,
+      "text": "amount(30000.0) & duration(60.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669108,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669109,
+      "text": "amount(30000.0) & payments(833.0) & duration(36.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669110,
+      "text": "amount(30000.0) & payments(625.0) & duration(48.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669111,
+      "text": "amount(30000.0) & payments(500.0) & duration(60.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669112,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) & salary(12541.0) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669113,
+      "text": "amount(30000.0) & payments(833.0) & duration(36.0) & salary(12541.0) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669114,
+      "text": "amount(30000.0) & payments(625.0) & duration(48.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669115,
+      "text": "amount(30000.0) & payments(500.0) & duration(60.0) & salary(12541.0) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    },
+    {
+      "id": 1669116,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) & salary(10177.0) & district(Karvina) → rating(A)",
+      "a": 72,
+      "b": 9,
+      "c": 1755,
+      "d": 4345,
+      "selected": "0"
+    },
+    {
+      "id": 1669117,
+      "text": "amount(30000.0) & payments(2500.0) & duration(12.0) & salary(12541.0) & district(Praha) → rating(A)",
+      "a": 144,
+      "b": 27,
+      "c": 1683,
+      "d": 4327,
+      "selected": "0"
+    },
+    {
+      "id": 1669118,
+      "text": "amount(30000.0) & payments(833.0) & duration(36.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 117,
+      "b": 45,
+      "c": 3510,
+      "d": 2509,
+      "selected": "0"
+    },
+    {
+      "id": 1669119,
+      "text": "amount(30000.0) & payments(625.0) & duration(48.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 27,
+      "c": 3537,
+      "d": 2527,
+      "selected": "0"
+    },
+    {
+      "id": 1669120,
+      "text": "amount(30000.0) & payments(500.0) & duration(60.0) & salary(12541.0) & district(Praha) → rating(C)",
+      "a": 90,
+      "b": 18,
+      "c": 3537,
+      "d": 2536,
+      "selected": "0"
+    }
+  ]
+}
