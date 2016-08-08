@@ -20,7 +20,13 @@ For usage of the API, the **API KEY** is required. This key is unique for each u
 The API key has to be included in all request sent to the API endpoint. It can be attachet in the GET param ```?apiKey={YOUR_API_KEY}``` or send in a header: ```Authorization: ApiKey {YOUR_API_KEY}```  
 
 ## Example usage of the API 
-The following section presents a sample use of the API in Python.
+The following section presents a sample use of the API in Python. The code uses the libraries
+```python
+import requests,json
+import pandas
+import time
+```
+
 
 ### Upload data
 EasyMiner supports data saved in a CSV file. Small files can be simply send in the POST request using this API. Big files can be uploaded using the UI or using the uploader in the module Easyminer-Data.
@@ -35,3 +41,90 @@ r = requests.post(API_URL+'/datasources?separator=%2C&encoding=utf8&type=limited
 datasource_id= r.json()["id"]
 ```
 
+The response of this requests contain details about the uploaded datasource. For next usage, it is necessary to parse at least the "id".
+
+For usage of an existing datasource, you can identify it using the *id*. The list of available datasources can be loaded using the request:
+ 
+```python
+headers = {"Accept":"application/json"}
+r = requests.get(API_URL+'/datasources?apiKey='+API_KEY, headers=headers)
+``` 
+ 
+### Create miner 
+"Miner" is an instance of EasyMiner data workspace, based on a selected datasource. 
+
+For miner creation, you should send a request like:
+
+```python
+headers = {'Content-Type': 'application/json',"Accept":"application/json"}
+json_data = json.dumps({"name": "TEST MINER","type": "cloud","datasourceId":datasource_id})
+r= requests.post(API_URL+"/miners?apiKey="+API_KEY,headers=headers,data=json_data.encode())
+miner_id= r.json()["id"]
+```  
+
+### Preprocess data (create attributes from data fields)
+Currently, the cloud version of EasyMiner supports only one preprocessing method called "each value - one bin". (More sophisticated methods are in development.)
+You have to send preprocessing request for each required data field.
+
+The following code reads the list of available data fields and sends the preprocessing requests for them.
+ 
+```python
+headers = {"Accept":"application/json"}
+r = requests.get(API_URL+'/datasources/'+datasource_id+'?apiKey='+API_KEY,headers=headers)
+datasource_columns=r.json()['column']
+attributesMap={}
+
+for col in df.columns:
+  column_name=col["name"]
+  json_data = json.dumps({"miner": miner_id,"name": column_name,"columnName": column_name, "specialPreprocessing":"eachOne"})
+  r = requests.post(API_URL+"/attributes?apiKey="+API_KEY,headers=headers,data=json_data.encode())
+  if r.status_code!=201:
+    break; #error occured
+  attributesMap[column_name]=r.json()['name']; #map of created attributes (based on the existing data fields)
+```
+
+### Create and solve data mining task
+TODO
+
+### Read results of data mining task
+#### PMML AssociationModel / GUHA PMML
+EasyMiner supports export of data mining results in the form of a GUHA PMML or in the form of standard PMML model AssociationRules.
+
+```python
+# export of standardized PMML AssociationRules
+r = requests.get(API_URL + '/tasks/' + task_id + '/pmml?model=associationmodel&apiKey=' + API_KEY)
+pmml = r.text
+
+# export of GUHA PMML
+r = requests.get(API_URL + '/tasks/' + task_id + '/pmml?model=guha&apiKey=' + API_KEY)
+guha_pmml = r.text
+```
+
+There is available also a visualisation - export in HTML form:
+
+```python 
+r = requests.get(API_URL + '/tasks/' + task_id + '/html?apiKey=' + API_KEY)
+html = r.text
+```
+
+The transformations are available in the GIT repository [EasyMiner-XML](https://github.com/KIZI/EasyMiner-XML/tree/master/transformations). There are transformations for both of the supported PMML formats.
+
+#### Task results in JSON
+Founded rules can be read (and collected etc.) also using API access. For each rule, there is available simple text form and information about values from the four field table.
+
+You can try the request:
+
+```python
+headers = {"Accept": "application/json"}
+r = requests.get(API_URL + '/tasks/' + task_id + '/rules?apiKey=' + API_KEY, headers=headers)
+rules = r.json()['rules']
+
+for rule in rules:
+  a = int(rule['a'])
+  b = int(rule['b'])
+  c = int(rule['c'])
+  d = int(rule['d'])
+  confidence = a / (a + b)
+  support = a / (a + b + c + d)
+  print(rule['text'] + ' | confidence=' + str(confidence) + ', support=' + str(support))
+```
