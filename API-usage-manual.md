@@ -20,11 +20,14 @@ For usage of the API, the **API KEY** is required. This key is unique for each u
 The API key has to be included in all request sent to the API endpoint. It can be attachet in the GET param ```?apiKey={YOUR_API_KEY}``` or send in a header: ```Authorization: ApiKey {YOUR_API_KEY}```  
 
 ## Example usage of the API 
-The following section presents a sample use of the API in Python. The code uses the libraries
+The following section presents a sample use of the API in Python. The code uses the libraries and constants
 ```python
 import requests,json
 import pandas
 import time
+
+API_KEY = ''
+API_URL = 'https://br-dev.lmcloud.vse.cz/easyminercenter/api'
 ```
 
 
@@ -83,8 +86,72 @@ for col in df.columns:
   attributesMap[column_name]=r.json()['name']; #map of created attributes (based on the existing data fields)
 ```
 
-### Create and solve data mining task
-TODO
+### Create (define) data mining task
+For new task definition it is necessary to input 3 types of params:
+* attributes list for antecedent
+* attributes list for consequent
+* threshold values of requested interest measures
+
+For attributes, it is also possible to fix its value.
+
+In the following example, we define a task pattern in the form *city('Prague') AND amount(\*) -> rating(\*)* with interest measures *confidence* and *support*.
+
+```python
+
+json_data = json.dumps({"miner": miner_id,
+                        "name": "Test task",
+                        "limitHits": 1000,
+                        "IMs": [
+                            {
+                                "name": "CONF",
+                                "value": 0.5
+                            },
+                            {
+                                "name": "SUPP",
+                                "value": 0.01
+                            }
+                        ],
+                        "antecedent": [
+                            {
+                                "attribute": "city",
+                                "fixedValue": "Prague"
+                            },
+                            {
+                                "attribute": "amount"
+                            }
+                        ],
+                        "consequent": [
+                            {
+                                "attribute": "rating"
+                            }
+                        ]
+                        })
+
+r = requests.post(API_URL+"/tasks/simple?apiKey="+API_KEY,headers=headers,data=json_data.encode())
+print("create task response code:" + str(r.status_code))
+task_id = r.json()["id"]
+task_id = str(task_id)
+```
+
+### Solve data mining task
+For solving of a defined task, you have to start it and then check its state, before it is solved (and results imported)
+
+```python
+  #start task
+  r = requests.get(API_URL+"/tasks/"+task_id+"/start?apiKey="+API_KEY,headers=headers)
+  while True:
+      time.sleep(1)
+      #check state
+      r= requests.get(API_URL+"/tasks/"+task_id+"/state?apiKey="+API_KEY,headers=headers)
+      task_state=r.json()["state"]
+      print("task_state:"+task_state)
+      if task_state=="solved":
+        break
+      if task_state=="failed":
+        print(dataset["filename"] + ": task failed executing")
+        break
+```
+
 
 ### Read results of data mining task
 #### PMML AssociationModel / GUHA PMML
