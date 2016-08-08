@@ -30,6 +30,9 @@ API_KEY = ''
 API_URL = 'https://br-dev.lmcloud.vse.cz/easyminercenter/api'
 ```
 
+The included response data are based on the test files:
+* [loans.csv](./api-example-data/loans.csv)
+* esif.csv
 
 ### Upload data
 EasyMiner supports data saved in a CSV file. Small files can be simply send in the POST request using this API. Big files can be uploaded using the UI or using the uploader in the module Easyminer-Data.
