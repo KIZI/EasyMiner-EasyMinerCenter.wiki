@@ -78,7 +78,7 @@ r = requests.get(API_URL+'/datasources/'+datasource_id+'?apiKey='+API_KEY,header
 datasource_columns=r.json()['column']
 attributed_datafields_map={}
 
-for col in df.columns:
+for col in datasource_columns:
   column_name=col["name"]
   json_data = json.dumps({"miner": miner_id,"name": column_name,"columnName": column_name, "specialPreprocessing":"eachOne"})
   r = requests.post(API_URL+"/attributes?apiKey="+API_KEY,headers=headers,data=json_data.encode())
