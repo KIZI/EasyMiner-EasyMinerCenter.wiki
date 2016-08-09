@@ -141,7 +141,7 @@ If you want to solve a task with only one attribute in consequent, it is possibl
 CONSEQUENT_ATTRIBUTE_NAME = "" #setup name of attribute in consequent
 
 antecedent=[]
-for (col,attribute_name) in attributes_datafields_map.items():
+for attribute_name in attributes_datafields_map.values():
   if attribute_name!=CONSEQUENT_ATTRIBUTE_NAME:
      antecedent.append({"attribute":attribute_name})  
 
@@ -242,5 +242,31 @@ for rule in rules:
 * [example output](./api-example-data/export-rules-loans.json)
 
 ### Example found association rule
+How to interpret found rules? We can explain it on a single rule from the example output (rule with ID 1668888):
+
+```
+amount(30000.0) & district(Uherske Hradiste) → rating(C)
+
+  confidende = 0.889
+  support =  0.012
+  a=72, b=9, c=3555, d=2545 
+```
+
+Interest measures are calculated from the four field table:
+
+|                    | **consequent** | **not consequent** |
+|--------------------|----------------|--------------------|
+| **antecedent**     | 72             | 9                  |
+| **not antecedent** | 3555           | 2545               |
+
 **TODO**
 
+# Complex demo code
+The following Python code represents an complex example of usage of the EasyMiner API.
+
+For this demo, we use a preprocessed version of dataset [ESIF Finance details](./api-example-data/esif.csv) from the project OpenBudgets.eu. Original version of this dataset [is available there](https://github.com/openbudgets/datasets/tree/master/ESIF/2014/raw). 
+
+```python
+#TODO
+
+```
