@@ -73,7 +73,7 @@ You have to send preprocessing request for each required data field.
 The following code reads the list of available data fields and sends the preprocessing requests for them.
  
 ```python
-headers = {"Accept":"application/json"}
+headers = {'Content-Type': 'application/json', "Accept": "application/json"}
 r = requests.get(API_URL+'/datasources/'+datasource_id+'?apiKey='+API_KEY,headers=headers)
 datasource_columns=r.json()['column']
 attributed_datafields_map={}
@@ -303,8 +303,9 @@ For this demo, we use a preprocessed version of dataset [ESIF Finance details](.
 ```python
 import requests, json
 import urllib
+import time
 
-API_KEY = ''  # you have to input your API KEY
+API_KEY = '9ba9afb9bb0ff18047f55bf6f526d40fc67fb3bbecfced'  # you have to input your API KEY
 API_URL = 'https://br-dev.lmcloud.vse.cz/easyminercenter/api'  # there has to be URL of the requested EasyMiner API endpoint
 
 ANTECEDENT_COLUMNS = []  # there can be list of data fields (columns) in the input CSV - if this array is empty, all data fields not included in consequent will be added into antecedent
@@ -330,8 +331,8 @@ r = requests.post(API_URL + "/miners?apiKey=" + API_KEY, headers=headers, data=j
 miner_id = r.json()["id"]
 
 # preprocess data fields to attributes
-headers = {"Accept": "application/json"}
-r = requests.get(API_URL + '/datasources/' + datasource_id + '?apiKey=' + API_KEY, headers=headers)
+headers = {'Content-Type': 'application/json', "Accept": "application/json"}
+r = requests.get(API_URL + '/datasources/' + str(datasource_id) + '?apiKey=' + API_KEY, headers=headers)
 datasource_columns = r.json()['column']
 attributes_columns_map = {}
 for col in datasource_columns:
@@ -341,8 +342,7 @@ for col in datasource_columns:
     r = requests.post(API_URL + "/attributes?apiKey=" + API_KEY, headers=headers, data=json_data.encode())
     if r.status_code != 201:
         break  # error occured
-    attributes_columns_map[column] = r.json()[
-        'name']  # map of created attributes (based on the existing data fields)
+    attributes_columns_map[column] = r.json()['name']  # map of created attributes (based on the existing data fields)
 
 # define data mining task
 antecedent = []
@@ -361,7 +361,7 @@ else:
 
 # prepare consequent pattern
 for column in CONSEQUENT_COLUMNS:
-    consequent.append({"attribute": CONSEQUENT_COLUMNS[column]})
+    consequent.append({"attribute": attributes_columns_map[column]})
 
     json_data = json.dumps({"miner": miner_id,
                             "name": "Test task",
@@ -382,7 +382,7 @@ for column in CONSEQUENT_COLUMNS:
 # define new data mining task
 r = requests.post(API_URL + "/tasks/simple?apiKey=" + API_KEY, headers=headers, data=json_data.encode())
 print("create task response code:" + str(r.status_code))
-task_id = r.json()["id"]
+task_id = str(r.json()["id"])
 
 # start task
 r = requests.get(API_URL + "/tasks/" + task_id + "/start?apiKey=" + API_KEY, headers=headers)
