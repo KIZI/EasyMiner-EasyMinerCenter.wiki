@@ -7,7 +7,7 @@ The work using API is fully combinable with the work usign UI.
 ## API Location
 API is available on the URL {APPLICATION_URL}**/api**, where {APPLICATION_URL} is the location of EasyMinerCenter.
 
-The API is documented using Swagger. 
+The API is documented using Swagger ([see documentation on our development server](http://br-dev.lmcloud.vse.cz/easyminercenter/api/))
 
 ### API KEY
 For usage of the API, the **API KEY** is required. This key is unique for each user. You can find it in the graphical UI:
@@ -76,7 +76,7 @@ The following code reads the list of available data fields and sends the preproc
 headers = {"Accept":"application/json"}
 r = requests.get(API_URL+'/datasources/'+datasource_id+'?apiKey='+API_KEY,headers=headers)
 datasource_columns=r.json()['column']
-attributesMap={}
+attributed_datafields_map={}
 
 for col in df.columns:
   column_name=col["name"]
@@ -84,7 +84,7 @@ for col in df.columns:
   r = requests.post(API_URL+"/attributes?apiKey="+API_KEY,headers=headers,data=json_data.encode())
   if r.status_code!=201:
     break; #error occured
-  attributesMap[column_name]=r.json()['name']; #map of created attributes (based on the existing data fields)
+  attributed_datafields_map[column_name]=r.json()['name']; #map of created attributes (based on the existing data fields)
 ```
 
 ### Create (define) data mining task
@@ -98,7 +98,6 @@ For attributes, it is also possible to fix its value.
 In the following example, we define a task pattern in the form *city('Prague') AND amount(\*) -> rating(\*)* with interest measures *confidence* and *support*.
 
 ```python
-
 json_data = json.dumps({"miner": miner_id,
                         "name": "Test task",
                         "limitHits": 1000,
@@ -132,6 +131,44 @@ r = requests.post(API_URL+"/tasks/simple?apiKey="+API_KEY,headers=headers,data=j
 print("create task response code:" + str(r.status_code))
 task_id = r.json()["id"]
 task_id = str(task_id)
+```
+
+If you want to solve a task with only one attribute in consequent, it is possible to generate the task settings automatically. Try the script:
+
+```python
+#uses the attributes_datafields_map generated in previous code example
+
+CONSEQUENT_ATTRIBUTE_NAME = "" #setup name of attribute in consequent
+
+antecedent=[]
+for attribute_name in attributes_datafields_map:
+  if attribute_name!=CONSEQUENT_ATTRIBUTE_NAME:
+     antecedent.append({"attribute":attribute_name})  
+
+json_data = json.dumps({"miner": miner_id,
+                        "name": "Test task",
+                        "limitHits": 1000,
+                        "IMs": [
+                            {
+                                "name": "CONF",
+                                "value": 0.5
+                            },
+                            {
+                                "name": "SUPP",
+                                "value": 0.01
+                            }
+                        ],
+                        "antecedent": antecedent,
+                        "consequent": [
+                            {
+                                "attribute": CONSEQUENT_ATTRIBUTE_NAME
+                            }
+                        ]
+                        })
+
+r = requests.post(API_URL+"/tasks/simple?apiKey="+API_KEY,headers=headers,data=json_data.encode())
+print("create task response code:" + str(r.status_code))
+task_id = r.json()["id"]
 ```
 
 ### Solve data mining task
@@ -183,7 +220,7 @@ html = r.text
 The transformations are available in the GIT repository [EasyMiner-XML](https://github.com/KIZI/EasyMiner-XML/tree/master/transformations). There are transformations for both of the supported PMML formats.
 
 #### Task results in JSON
-Founded rules can be read (and collected etc.) also using API access. For each rule, there is available simple text form and information about values from the four field table.
+Found rules can be read (and collected etc.) also using API access. For each rule, there is available simple text form and information about values from the four field table.
 
 You can try the request:
 
@@ -203,3 +240,7 @@ for rule in rules:
 ```
 
 * [example output](./api-example-data/export-rules-loans.json)
+
+### Example found association rule
+**TODO**
+
