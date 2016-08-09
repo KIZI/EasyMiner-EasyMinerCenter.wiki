@@ -305,15 +305,15 @@ import requests, json
 import urllib
 import time
 
-API_KEY = '9ba9afb9bb0ff18047f55bf6f526d40fc67fb3bbecfced'  # you have to input your API KEY
+API_KEY = ''  # you have to input your API KEY
 API_URL = 'https://br-dev.lmcloud.vse.cz/easyminercenter/api'  # there has to be URL of the requested EasyMiner API endpoint
 
 ANTECEDENT_COLUMNS = []  # there can be list of data fields (columns) in the input CSV - if this array is empty, all data fields not included in consequent will be added into antecedent
-CONSEQUENT_COLUMNS = []  # data fields for the consequent
-MIN_CONFIDENCE = 0.4  # requested minimal value of confidence
-MIN_SUPPORT = 0.01  # requested minimal value of support
+CONSEQUENT_COLUMNS = ["Technical_Assistance_5"]  # data fields for the consequent
+MIN_CONFIDENCE = 0.7  # requested minimal value of confidence
+MIN_SUPPORT = 0.1  # requested minimal value of support
 
-CSV_FILE = ""  # path to the CSV file
+CSV_FILE = "esif.csv"  # path to the CSV file
 CSV_SEPARATOR = ";"
 CSV_ENCODING = "utf8"
 
@@ -355,8 +355,8 @@ if len(ANTECEDENT_COLUMNS):
         antecedent.append({"attribute": attributes_columns_map[column]})
 else:
     # add to antecedent all fields not used in consequent
-    for (column, attribute_name) in attributes_datafields_map:
-        if column in CONSEQUENT_COLUMNS:
+    for (column, attribute_name) in attributes_columns_map.items():
+        if not(column in CONSEQUENT_COLUMNS):
             antecedent.append({"attribute": attribute_name})
 
 # prepare consequent pattern
@@ -411,3 +411,7 @@ pmml = r.text
 r = requests.get(API_URL + '/tasks/' + task_id + '/pmml?model=guha&apiKey=' + API_KEY)
 guha_pmml = r.text
 ```
+
+* [task results as JSON](./api-example-data/esif-rules.json)
+* [task results in GUHA PMML](./api-example-data/esif-guha-pmml.xml)
+* [task results in PMML AssociationModel](./api-example-data/esif-association-model.xml)

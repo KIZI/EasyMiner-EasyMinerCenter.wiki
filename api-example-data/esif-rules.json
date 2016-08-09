@@ -1,0 +1,2049 @@
+{
+  "task": {
+    "id": 2530,
+    "uuid": "57aa5e55bfd1c",
+    "miner": 357,
+    "name": "Test task",
+    "type": "cloud",
+    "state": "solved",
+    "importState": "done",
+    "rulesCount": 226,
+    "rulesOrder": "default"
+  },
+  "rules": [
+    {
+      "id": 1671253,
+      "text": "competitiveness_of_smes_5((55;60]) → technical_assistance_5((55;60])",
+      "a": 3,
+      "b": 1,
+      "c": 0,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671254,
+      "text": "low_carbon_economy_5((60;65]) → technical_assistance_5((55;60])",
+      "a": 3,
+      "b": 1,
+      "c": 0,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671255,
+      "text": "sustainable_quality_employment_5((70;75]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671256,
+      "text": "educational_vocational_training_5((85;90]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671257,
+      "text": "sustainable_quality_employment_5((85;90]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671258,
+      "text": "competitiveness_of_smes_5((70;75]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 1,
+      "c": 1,
+      "d": 24,
+      "selected": "0"
+    },
+    {
+      "id": 1671259,
+      "text": "social_inclusion_5((70;75]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 1,
+      "c": 1,
+      "d": 24,
+      "selected": "0"
+    },
+    {
+      "id": 1671260,
+      "text": "social_inclusion_5((75;80]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 1,
+      "c": 2,
+      "d": 23,
+      "selected": "0"
+    },
+    {
+      "id": 1671261,
+      "text": "sustainable_quality_employment_5((75;80]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 1,
+      "c": 2,
+      "d": 23,
+      "selected": "0"
+    },
+    {
+      "id": 1671262,
+      "text": "educational_vocational_training_5((75;80]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 1,
+      "c": 2,
+      "d": 23,
+      "selected": "0"
+    },
+    {
+      "id": 1671263,
+      "text": "environment_protection_resource_efficiency_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671264,
+      "text": "competitiveness_of_smes_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671265,
+      "text": "social_inclusion_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671266,
+      "text": "sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 1,
+      "c": 3,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671267,
+      "text": "research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671268,
+      "text": "educational_vocational_training_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 1,
+      "c": 3,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671269,
+      "text": "low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 6,
+      "b": 1,
+      "c": 1,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671270,
+      "text": "competitiveness_of_smes_5((55;60]) & low_carbon_economy_5((60;65]) → technical_assistance_5((55;60])",
+      "a": 3,
+      "b": 0,
+      "c": 0,
+      "d": 26,
+      "selected": "0"
+    },
+    {
+      "id": 1671271,
+      "text": "network_infrastructures_in_transport_and_energy_5((75;80]) & sustainable_quality_employment_5((70;75]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671272,
+      "text": "sustainable_quality_employment_5((70;75]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671273,
+      "text": "educational_vocational_training_5((85;90]) & information_communication_technologies_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671274,
+      "text": "educational_vocational_training_5((85;90]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671275,
+      "text": "sustainable_quality_employment_5((85;90]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671276,
+      "text": "information_communication_technologies_5((80;85]) & sustainable_quality_employment_5((85;90]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671277,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((85;90]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671278,
+      "text": "competitiveness_of_smes_5((70;75]) & environment_protection_resource_efficiency_5((75;80]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671279,
+      "text": "competitiveness_of_smes_5((70;75]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671280,
+      "text": "social_inclusion_5((70;75]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671281,
+      "text": "network_infrastructures_in_transport_and_energy_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671282,
+      "text": "educational_vocational_training_5((75;80]) & social_inclusion_5((75;80]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 0,
+      "c": 2,
+      "d": 24,
+      "selected": "0"
+    },
+    {
+      "id": 1671283,
+      "text": "social_inclusion_5((75;80]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 0,
+      "c": 2,
+      "d": 24,
+      "selected": "0"
+    },
+    {
+      "id": 1671284,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((75;80]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 1,
+      "c": 2,
+      "d": 23,
+      "selected": "0"
+    },
+    {
+      "id": 1671285,
+      "text": "educational_vocational_training_5((75;80]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 0,
+      "c": 2,
+      "d": 24,
+      "selected": "0"
+    },
+    {
+      "id": 1671286,
+      "text": "environment_protection_resource_efficiency_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671287,
+      "text": "information_communication_technologies_5((80;85]) & environment_protection_resource_efficiency_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671288,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671289,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671290,
+      "text": "competitiveness_of_smes_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671291,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671292,
+      "text": "competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671293,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671294,
+      "text": "competitiveness_of_smes_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671295,
+      "text": "competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671296,
+      "text": "social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671297,
+      "text": "social_inclusion_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671298,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671299,
+      "text": "social_inclusion_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671300,
+      "text": "social_inclusion_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671301,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671302,
+      "text": "social_inclusion_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671303,
+      "text": "social_inclusion_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671304,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671305,
+      "text": "sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671306,
+      "text": "educational_vocational_training_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671307,
+      "text": "sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671308,
+      "text": "information_communication_technologies_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671309,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 1,
+      "c": 3,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671310,
+      "text": "educational_vocational_training_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671311,
+      "text": "low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671312,
+      "text": "environment_protection_resource_efficiency_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671313,
+      "text": "information_communication_technologies_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671314,
+      "text": "climate_change_adaptation_risk_prevention_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671315,
+      "text": "efficient_public_administration_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671316,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671317,
+      "text": "educational_vocational_training_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671318,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671319,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671320,
+      "text": "information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671321,
+      "text": "climate_change_adaptation_risk_prevention_5((75;80]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671322,
+      "text": "low_carbon_economy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671323,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 6,
+      "b": 1,
+      "c": 1,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671324,
+      "text": "information_communication_technologies_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671325,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 6,
+      "b": 1,
+      "c": 1,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671326,
+      "text": "network_infrastructures_in_transport_and_energy_5((75;80]) & sustainable_quality_employment_5((70;75]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671327,
+      "text": "educational_vocational_training_5((85;90]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671328,
+      "text": "information_communication_technologies_5((80;85]) & sustainable_quality_employment_5((85;90]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671329,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((85;90]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671330,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((85;90]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671331,
+      "text": "competitiveness_of_smes_5((70;75]) & environment_protection_resource_efficiency_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((70;75])",
+      "a": 3,
+      "b": 0,
+      "c": 1,
+      "d": 25,
+      "selected": "0"
+    },
+    {
+      "id": 1671332,
+      "text": "educational_vocational_training_5((75;80]) & social_inclusion_5((75;80]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((75;80])",
+      "a": 3,
+      "b": 0,
+      "c": 2,
+      "d": 24,
+      "selected": "0"
+    },
+    {
+      "id": 1671333,
+      "text": "information_communication_technologies_5((80;85]) & environment_protection_resource_efficiency_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671334,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671335,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671336,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671337,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671338,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671339,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671340,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671341,
+      "text": "competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671342,
+      "text": "competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671343,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671344,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671345,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671346,
+      "text": "competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671347,
+      "text": "competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671348,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671349,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671350,
+      "text": "competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671351,
+      "text": "social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671352,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671353,
+      "text": "social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671354,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671355,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671356,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671357,
+      "text": "social_inclusion_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671358,
+      "text": "social_inclusion_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671359,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671360,
+      "text": "social_inclusion_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671361,
+      "text": "social_inclusion_5((80;85]) & efficient_public_administration_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671362,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671363,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671364,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671365,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671366,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671367,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671368,
+      "text": "social_inclusion_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671369,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671370,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671371,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671372,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671373,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671374,
+      "text": "educational_vocational_training_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671375,
+      "text": "sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671376,
+      "text": "information_communication_technologies_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671377,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671378,
+      "text": "educational_vocational_training_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671379,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671380,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671381,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671382,
+      "text": "educational_vocational_training_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671383,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671384,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671385,
+      "text": "information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671386,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671387,
+      "text": "environment_protection_resource_efficiency_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671388,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671389,
+      "text": "information_communication_technologies_5((80;85]) & efficient_public_administration_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671390,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671391,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671392,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671393,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671394,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671395,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671396,
+      "text": "information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671397,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 5,
+      "b": 0,
+      "c": 2,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671398,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 1,
+      "c": 4,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671399,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671400,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671401,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 1,
+      "c": 3,
+      "d": 21,
+      "selected": "0"
+    },
+    {
+      "id": 1671402,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((85;90]) & low_carbon_economy_5((80;85]) → technical_a",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671403,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((80;85]) & low_carbon_economy_5((80;85]) →",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671404,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671405,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671406,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671407,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671408,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_assistance_5((80;",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671409,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671410,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671411,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671412,
+      "text": "competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671413,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((8",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671414,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671415,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistan",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671416,
+      "text": "competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_assistance_5((8",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671417,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) → techn",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671418,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671419,
+      "text": "social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671420,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671421,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671422,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671423,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_assistance",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671424,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671425,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) → technical_ass",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671426,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671427,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671428,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671429,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671430,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671431,
+      "text": "social_inclusion_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_5((80",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671432,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & research_innovation_5((80;85]) → technical_assistance",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671433,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & efficient_public_administration_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671434,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671435,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & climate_change_adaptation_risk_prevention_5((75;80]) & research_innovation_5((80;85]) → technical_assistance_",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671436,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671437,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671438,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671439,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) → technical_as",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671440,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistance_5((8",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671441,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) ",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671442,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_as",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671443,
+      "text": "educational_vocational_training_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671444,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_assista",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671445,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85]",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671446,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_5((80;85]) → technical_",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671447,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) → technical_assistan",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671448,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85])",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671449,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5((80;85",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671450,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;85]) → technical",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671451,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671452,
+      "text": "network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) & research_innovation_5((80;85",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671453,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) & research_innovation_5((80;85]) → technical",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671454,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) → technical_",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671455,
+      "text": "information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & efficient_public_administration_5((80;85]) → technical_",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671456,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assistance_5(",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671457,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_innovation_5((80;8",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671458,
+      "text": "social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technic",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671459,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671460,
+      "text": "educational_vocational_training_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671461,
+      "text": "information_communication_technologies_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & efficient_public_a",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671462,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technical_assist",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671463,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_innovation_",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671464,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → ",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671465,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & research_inno",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671466,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671467,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) → technica",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671468,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80;85]) →",
+      "a": 4,
+      "b": 0,
+      "c": 3,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671469,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & research_inn",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671470,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovation_5((80",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671471,
+      "text": "social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & environment_protection_resource_efficiency_5((75;80]) & climate_change_adaptation_risk_prevention_5((75;80]) ",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671472,
+      "text": "social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & efficient_public_administration_5((80;85]) & research_inn",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671473,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_e",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671474,
+      "text": "educational_vocational_training_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5((80;85]) & research_innovatio",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671475,
+      "text": "educational_vocational_training_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85]) & research_i",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671476,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & competitiveness_of_smes_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_economy_5((80;85",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671477,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & sustainable_quality_employment_5((80;85]) & low_carbon_economy_5",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    },
+    {
+      "id": 1671478,
+      "text": "educational_vocational_training_5((80;85]) & social_inclusion_5((80;85]) & information_communication_technologies_5((80;85]) & network_infrastructures_in_transport_and_energy_5((80;85]) & low_carbon_e",
+      "a": 3,
+      "b": 0,
+      "c": 4,
+      "d": 22,
+      "selected": "0"
+    }
+  ]
+}

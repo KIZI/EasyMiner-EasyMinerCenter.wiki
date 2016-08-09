@@ -1,0 +1,3496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PMML xmlns="http://www.dmg.org/PMML-4_2" version="4.2">
+    <Header>
+        <Extension name="author" value="Stanislav Vojíř"/>
+        <Extension name="subsystem" value="cloud"/>
+        <Extension name="module" value="cloud"/>
+        <Extension name="format" value="AssociationModel"/>
+        <Extension name="dataset" value=""/>
+        <Application name="EasyMiner" version="2.3b"/>
+        <Timestamp>2016-08-10 00:55:48 GMT + 02:00</Timestamp>
+    </Header>
+    <DataDictionary numberOfFields="2">
+        <DataField name="transaction" optype="categorical" dataType="string"/>
+        <DataField name="item" optype="categorical" dataType="string"/>
+    </DataDictionary>
+    <TransformationDictionary/>
+    <AssociationModel functionName="associationRules" numberOfTransactions="29" numberOfRules="226" numberOfItems="286"
+                      numberOfItemsets="230">
+        <MiningSchema>
+            <MiningField name="transaction" usageType="group"/>
+            <MiningField name="item" usageType="active"/>
+        </MiningSchema>
+        <Item id="i58407" value="competitiveness_of_smes_5=(55;60]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(55;60]"/>
+        </Item>
+        <Item id="i58398" value="technical_assistance_5=(55;60]">
+            <Extension name="field" value="technical_assistance_5"/>
+            <Extension name="value" value="(55;60]"/>
+        </Item>
+        <Item id="i58413" value="low_carbon_economy_5=(60;65]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(60;65]"/>
+        </Item>
+        <Item id="i58416" value="sustainable_quality_employment_5=(70;75]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58412" value="technical_assistance_5=(70;75]">
+            <Extension name="field" value="technical_assistance_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58393" value="educational_vocational_training_5=(85;90]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58417" value="technical_assistance_5=(80;85]">
+            <Extension name="field" value="technical_assistance_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58404" value="sustainable_quality_employment_5=(85;90]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58400" value="competitiveness_of_smes_5=(70;75]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58401" value="social_inclusion_5=(70;75]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58406" value="social_inclusion_5=(75;80]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58392" value="technical_assistance_5=(75;80]">
+            <Extension name="field" value="technical_assistance_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58403" value="sustainable_quality_employment_5=(75;80]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58410" value="educational_vocational_training_5=(75;80]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58396" value="environment_protection_resource_efficiency_5=(80;85]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58407" value="competitiveness_of_smes_5=(55;60]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(55;60]"/>
+        </Item>
+        <Item id="i58413" value="low_carbon_economy_5=(60;65]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(60;65]"/>
+        </Item>
+        <Item id="i58395" value="network_infrastructures_in_transport_and_energy_5=(75;80]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58416" value="sustainable_quality_employment_5=(70;75]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58416" value="sustainable_quality_employment_5=(70;75]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58393" value="educational_vocational_training_5=(85;90]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58393" value="educational_vocational_training_5=(85;90]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58404" value="sustainable_quality_employment_5=(85;90]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58404" value="sustainable_quality_employment_5=(85;90]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58404" value="sustainable_quality_employment_5=(85;90]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58400" value="competitiveness_of_smes_5=(70;75]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58408" value="environment_protection_resource_efficiency_5=(75;80]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58400" value="competitiveness_of_smes_5=(70;75]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58401" value="social_inclusion_5=(70;75]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(70;75]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58395" value="network_infrastructures_in_transport_and_energy_5=(75;80]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58406" value="social_inclusion_5=(75;80]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58410" value="educational_vocational_training_5=(75;80]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58406" value="social_inclusion_5=(75;80]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58403" value="sustainable_quality_employment_5=(75;80]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58410" value="educational_vocational_training_5=(75;80]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58396" value="environment_protection_resource_efficiency_5=(80;85]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58396" value="environment_protection_resource_efficiency_5=(80;85]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58396" value="environment_protection_resource_efficiency_5=(80;85]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58408" value="environment_protection_resource_efficiency_5=(75;80]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58399" value="social_inclusion_5=(80;85]">
+            <Extension name="field" value="social_inclusion_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58408" value="environment_protection_resource_efficiency_5=(75;80]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58411" value="educational_vocational_training_5=(80;85]">
+            <Extension name="field" value="educational_vocational_training_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58404" value="sustainable_quality_employment_5=(85;90]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(85;90]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58396" value="environment_protection_resource_efficiency_5=(80;85]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58394" value="competitiveness_of_smes_5=(80;85]">
+            <Extension name="field" value="competitiveness_of_smes_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58409" value="information_communication_technologies_5=(80;85]">
+            <Extension name="field" value="information_communication_technologies_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58408" value="environment_protection_resource_efficiency_5=(75;80]">
+            <Extension name="field" value="environment_protection_resource_efficiency_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58418" value="sustainable_quality_employment_5=(80;85]">
+            <Extension name="field" value="sustainable_quality_employment_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58415" value="network_infrastructures_in_transport_and_energy_5=(80;85]">
+            <Extension name="field" value="network_infrastructures_in_transport_and_energy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58402" value="climate_change_adaptation_risk_prevention_5=(75;80]">
+            <Extension name="field" value="climate_change_adaptation_risk_prevention_5"/>
+            <Extension name="value" value="(75;80]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58405" value="efficient_public_administration_5=(80;85]">
+            <Extension name="field" value="efficient_public_administration_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58414" value="low_carbon_economy_5=(80;85]">
+            <Extension name="field" value="low_carbon_economy_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Item id="i58397" value="research_innovation_5=(80;85]">
+            <Extension name="field" value="research_innovation_5"/>
+            <Extension name="value" value="(80;85]"/>
+        </Item>
+        <Itemset id="c313830" numberOfItems="1">
+            <ItemRef>i58407</ItemRef>
+        </Itemset>
+        <Itemset id="c313831" numberOfItems="1">
+            <ItemRef>i58398</ItemRef>
+        </Itemset>
+        <Itemset id="c313832" numberOfItems="1">
+            <ItemRef>i58413</ItemRef>
+        </Itemset>
+        <Itemset id="c313833" numberOfItems="1">
+            <ItemRef>i58416</ItemRef>
+        </Itemset>
+        <Itemset id="c313834" numberOfItems="1">
+            <ItemRef>i58412</ItemRef>
+        </Itemset>
+        <Itemset id="c313835" numberOfItems="1">
+            <ItemRef>i58393</ItemRef>
+        </Itemset>
+        <Itemset id="c313836" numberOfItems="1">
+            <ItemRef>i58417</ItemRef>
+        </Itemset>
+        <Itemset id="c313837" numberOfItems="1">
+            <ItemRef>i58404</ItemRef>
+        </Itemset>
+        <Itemset id="c313838" numberOfItems="1">
+            <ItemRef>i58400</ItemRef>
+        </Itemset>
+        <Itemset id="c313839" numberOfItems="1">
+            <ItemRef>i58401</ItemRef>
+        </Itemset>
+        <Itemset id="c313840" numberOfItems="1">
+            <ItemRef>i58406</ItemRef>
+        </Itemset>
+        <Itemset id="c313841" numberOfItems="1">
+            <ItemRef>i58392</ItemRef>
+        </Itemset>
+        <Itemset id="c313842" numberOfItems="1">
+            <ItemRef>i58403</ItemRef>
+        </Itemset>
+        <Itemset id="c313843" numberOfItems="1">
+            <ItemRef>i58410</ItemRef>
+        </Itemset>
+        <Itemset id="c313844" numberOfItems="1">
+            <ItemRef>i58396</ItemRef>
+        </Itemset>
+        <Itemset id="c313845" numberOfItems="1">
+            <ItemRef>i58394</ItemRef>
+        </Itemset>
+        <Itemset id="c313846" numberOfItems="1">
+            <ItemRef>i58399</ItemRef>
+        </Itemset>
+        <Itemset id="c313847" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313848" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313849" numberOfItems="1">
+            <ItemRef>i58411</ItemRef>
+        </Itemset>
+        <Itemset id="c313850" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313679" numberOfItems="2">
+            <ItemRef>i58407</ItemRef>
+            <ItemRef>i58413</ItemRef>
+        </Itemset>
+        <Itemset id="c313702" numberOfItems="2">
+            <ItemRef>i58395</ItemRef>
+            <ItemRef>i58416</ItemRef>
+        </Itemset>
+        <Itemset id="c313701" numberOfItems="2">
+            <ItemRef>i58402</ItemRef>
+            <ItemRef>i58416</ItemRef>
+        </Itemset>
+        <Itemset id="c313657" numberOfItems="2">
+            <ItemRef>i58393</ItemRef>
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313625" numberOfItems="2">
+            <ItemRef>i58393</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313703" numberOfItems="2">
+            <ItemRef>i58404</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313669" numberOfItems="2">
+            <ItemRef>i58404</ItemRef>
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313637" numberOfItems="2">
+            <ItemRef>i58404</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313645" numberOfItems="2">
+            <ItemRef>i58400</ItemRef>
+            <ItemRef>i58408</ItemRef>
+        </Itemset>
+        <Itemset id="c313621" numberOfItems="2">
+            <ItemRef>i58400</ItemRef>
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313627" numberOfItems="2">
+            <ItemRef>i58401</ItemRef>
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313726" numberOfItems="2">
+            <ItemRef>i58395</ItemRef>
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313665" numberOfItems="2">
+            <ItemRef>i58406</ItemRef>
+            <ItemRef>i58410</ItemRef>
+        </Itemset>
+        <Itemset id="c313643" numberOfItems="2">
+            <ItemRef>i58406</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313686" numberOfItems="2">
+            <ItemRef>i58403</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313658" numberOfItems="2">
+            <ItemRef>i58410</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313624" numberOfItems="2">
+            <ItemRef>i58396</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313622" numberOfItems="2">
+            <ItemRef>i58396</ItemRef>
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313633" numberOfItems="2">
+            <ItemRef>i58396</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313704" numberOfItems="2">
+            <ItemRef>i58394</ItemRef>
+            <ItemRef>i58399</ItemRef>
+        </Itemset>
+        <Itemset id="c313623" numberOfItems="2">
+            <ItemRef>i58394</ItemRef>
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313678" numberOfItems="2">
+            <ItemRef>i58394</ItemRef>
+            <ItemRef>i58411</ItemRef>
+        </Itemset>
+        <Itemset id="c313687" numberOfItems="2">
+            <ItemRef>i58394</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313618" numberOfItems="2">
+            <ItemRef>i58394</ItemRef>
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313639" numberOfItems="2">
+            <ItemRef>i58394</ItemRef>
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313721" numberOfItems="2">
+            <ItemRef>i58394</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313641" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313652" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58399</ItemRef>
+        </Itemset>
+        <Itemset id="c313635" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58411</ItemRef>
+        </Itemset>
+        <Itemset id="c313642" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313680" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58408</ItemRef>
+        </Itemset>
+        <Itemset id="c313615" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313628" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313708" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313646" numberOfItems="2">
+            <ItemRef>i58399</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313650" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313620" numberOfItems="2">
+            <ItemRef>i58411</ItemRef>
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313695" numberOfItems="2">
+            <ItemRef>i58414</ItemRef>
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313638" numberOfItems="2">
+            <ItemRef>i58409</ItemRef>
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313694" numberOfItems="2">
+            <ItemRef>i58415</ItemRef>
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313690" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58411</ItemRef>
+        </Itemset>
+        <Itemset id="c313619" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313634" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58408</ItemRef>
+        </Itemset>
+        <Itemset id="c313720" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313632" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313722" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313711" numberOfItems="2">
+            <ItemRef>i58397</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313629" numberOfItems="2">
+            <ItemRef>i58411</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313683" numberOfItems="2">
+            <ItemRef>i58409</ItemRef>
+            <ItemRef>i58411</ItemRef>
+        </Itemset>
+        <Itemset id="c313682" numberOfItems="2">
+            <ItemRef>i58411</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313653" numberOfItems="2">
+            <ItemRef>i58409</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313655" numberOfItems="2">
+            <ItemRef>i58402</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313671" numberOfItems="2">
+            <ItemRef>i58405</ItemRef>
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313716" numberOfItems="2">
+            <ItemRef>i58414</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313666" numberOfItems="2">
+            <ItemRef>i58402</ItemRef>
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313717" numberOfItems="2">
+            <ItemRef>i58409</ItemRef>
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313768" numberOfItems="1">
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313731" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313772" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313696" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313797" numberOfItems="1">
+            <ItemRef>i58404</ItemRef>
+        </Itemset>
+        <Itemset id="c313749" numberOfItems="1">
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313737" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313713" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313661" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313784" numberOfItems="1">
+            <ItemRef>i58396</ItemRef>
+        </Itemset>
+        <Itemset id="c313746" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313742" numberOfItems="1">
+            <ItemRef>i58394</ItemRef>
+        </Itemset>
+        <Itemset id="c313801" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313771" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313715" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313752" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313750" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313734" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313759" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313644" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313705" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313727" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313706" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313660" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313791" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313651" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313688" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313730" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313626" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313662" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313692" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313689" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313764" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313647" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313649" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313714" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313740" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313667" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313668" numberOfItems="1">
+            <ItemRef>i58409</ItemRef>
+        </Itemset>
+        <Itemset id="c313670" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313617" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313681" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313724" numberOfItems="1">
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313745" numberOfItems="1">
+            <ItemRef>i58408</ItemRef>
+        </Itemset>
+        <Itemset id="c313725" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313691" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313732" numberOfItems="1">
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313659" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313656" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313766" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313700" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313751" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313709" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313779" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313763" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313767" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313630" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313735" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313729" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313676" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313793" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313685" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313640" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313739" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313762" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313654" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313673" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313693" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313697" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313794" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313744" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313780" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313699" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313760" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313733" numberOfItems="1">
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313755" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313823" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313826" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313796" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313810" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313817" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313816" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313803" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313783" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313812" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313813" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313792" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313778" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313664" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313736" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313805" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313663" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313756" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313754" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313631" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313741" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313782" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313710" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313718" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313738" numberOfItems="1">
+            <ItemRef>i58418</ItemRef>
+        </Itemset>
+        <Itemset id="c313781" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313675" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313774" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313684" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313723" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313765" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313757" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313776" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313719" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313758" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313672" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313785" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313698" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313707" numberOfItems="1">
+            <ItemRef>i58415</ItemRef>
+        </Itemset>
+        <Itemset id="c313761" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313807" numberOfItems="1">
+            <ItemRef>i58402</ItemRef>
+        </Itemset>
+        <Itemset id="c313773" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313753" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313802" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313799" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313821" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313820" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313770" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313712" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313808" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313815" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313786" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313814" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313819" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313824" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313828" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313811" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313798" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313804" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313818" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313775" numberOfItems="1">
+            <ItemRef>i58405</ItemRef>
+        </Itemset>
+        <Itemset id="c313788" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313748" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313743" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313787" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313769" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313825" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313790" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313789" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313822" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313809" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313777" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313747" numberOfItems="1">
+            <ItemRef>i58414</ItemRef>
+        </Itemset>
+        <Itemset id="c313827" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313829" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313806" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313795" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <Itemset id="c313800" numberOfItems="1">
+            <ItemRef>i58397</ItemRef>
+        </Itemset>
+        <AssociationRule id="1671253" antecedent="c313830" consequent="c313831" confidence="0.75" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="0"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671254" antecedent="c313832" consequent="c313831" confidence="0.75" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="0"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671255" antecedent="c313833" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671256" antecedent="c313835" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671257" antecedent="c313837" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671258" antecedent="c313838" consequent="c313834" confidence="0.75" support="0.103448"
+                         lift="5.4375">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="24"/>
+        </AssociationRule>
+        <AssociationRule id="1671259" antecedent="c313839" consequent="c313834" confidence="0.75" support="0.103448"
+                         lift="5.4375">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="24"/>
+        </AssociationRule>
+        <AssociationRule id="1671260" antecedent="c313840" consequent="c313841" confidence="0.75" support="0.103448"
+                         lift="4.35">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="23"/>
+        </AssociationRule>
+        <AssociationRule id="1671261" antecedent="c313842" consequent="c313841" confidence="0.75" support="0.103448"
+                         lift="4.35">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="23"/>
+        </AssociationRule>
+        <AssociationRule id="1671262" antecedent="c313843" consequent="c313841" confidence="0.75" support="0.103448"
+                         lift="4.35">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="23"/>
+        </AssociationRule>
+        <AssociationRule id="1671263" antecedent="c313844" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671264" antecedent="c313845" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671265" antecedent="c313846" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671266" antecedent="c313847" consequent="c313836" confidence="0.8" support="0.137931"
+                         lift="3.31429">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671267" antecedent="c313848" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671268" antecedent="c313849" consequent="c313836" confidence="0.8" support="0.137931"
+                         lift="3.31429">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671269" antecedent="c313850" consequent="c313836" confidence="0.857143" support="0.206897"
+                         lift="3.55102">
+            <Extension name="a" value="6"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671270" antecedent="c313679" consequent="c313831" confidence="1" support="0.103448"
+                         lift="9.66667">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="0"/>
+            <Extension name="d" value="26"/>
+        </AssociationRule>
+        <AssociationRule id="1671271" antecedent="c313702" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671272" antecedent="c313701" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671273" antecedent="c313657" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671274" antecedent="c313625" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671275" antecedent="c313703" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671276" antecedent="c313669" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671277" antecedent="c313637" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671278" antecedent="c313645" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671279" antecedent="c313621" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671280" antecedent="c313627" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671281" antecedent="c313726" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671282" antecedent="c313665" consequent="c313841" confidence="1" support="0.103448"
+                         lift="5.8">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="24"/>
+        </AssociationRule>
+        <AssociationRule id="1671283" antecedent="c313643" consequent="c313841" confidence="1" support="0.103448"
+                         lift="5.8">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="24"/>
+        </AssociationRule>
+        <AssociationRule id="1671284" antecedent="c313686" consequent="c313841" confidence="0.75" support="0.103448"
+                         lift="4.35">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="23"/>
+        </AssociationRule>
+        <AssociationRule id="1671285" antecedent="c313658" consequent="c313841" confidence="1" support="0.103448"
+                         lift="5.8">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="24"/>
+        </AssociationRule>
+        <AssociationRule id="1671286" antecedent="c313624" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671287" antecedent="c313622" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671288" antecedent="c313633" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671289" antecedent="c313704" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671290" antecedent="c313623" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671291" antecedent="c313678" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671292" antecedent="c313687" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671293" antecedent="c313618" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671294" antecedent="c313639" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671295" antecedent="c313721" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671296" antecedent="c313641" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671297" antecedent="c313652" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671298" antecedent="c313635" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671299" antecedent="c313642" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671300" antecedent="c313680" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671301" antecedent="c313615" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671302" antecedent="c313628" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671303" antecedent="c313708" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671304" antecedent="c313646" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671305" antecedent="c313650" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671306" antecedent="c313620" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671307" antecedent="c313695" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671308" antecedent="c313638" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671309" antecedent="c313694" consequent="c313836" confidence="0.8" support="0.137931"
+                         lift="3.31429">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671310" antecedent="c313690" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671311" antecedent="c313619" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671312" antecedent="c313634" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671313" antecedent="c313720" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671314" antecedent="c313632" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671315" antecedent="c313722" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671316" antecedent="c313711" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671317" antecedent="c313629" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671318" antecedent="c313683" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671319" antecedent="c313682" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671320" antecedent="c313653" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671321" antecedent="c313655" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671322" antecedent="c313671" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671323" antecedent="c313716" consequent="c313836" confidence="0.857143" support="0.206897"
+                         lift="3.55102">
+            <Extension name="a" value="6"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671324" antecedent="c313666" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671325" antecedent="c313717" consequent="c313836" confidence="0.857143" support="0.206897"
+                         lift="3.55102">
+            <Extension name="a" value="6"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671326" antecedent="c313768" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671327" antecedent="c313731" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671328" antecedent="c313772" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671329" antecedent="c313696" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671330" antecedent="c313797" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671331" antecedent="c313749" consequent="c313834" confidence="1" support="0.103448"
+                         lift="7.25">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="1"/>
+            <Extension name="d" value="25"/>
+        </AssociationRule>
+        <AssociationRule id="1671332" antecedent="c313737" consequent="c313841" confidence="1" support="0.103448"
+                         lift="5.8">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="24"/>
+        </AssociationRule>
+        <AssociationRule id="1671333" antecedent="c313713" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671334" antecedent="c313661" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671335" antecedent="c313784" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671336" antecedent="c313746" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671337" antecedent="c313742" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671338" antecedent="c313801" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671339" antecedent="c313771" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671340" antecedent="c313715" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671341" antecedent="c313752" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671342" antecedent="c313750" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671343" antecedent="c313734" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671344" antecedent="c313759" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671345" antecedent="c313644" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671346" antecedent="c313705" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671347" antecedent="c313727" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671348" antecedent="c313706" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671349" antecedent="c313660" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671350" antecedent="c313791" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671351" antecedent="c313651" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671352" antecedent="c313688" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671353" antecedent="c313730" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671354" antecedent="c313626" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671355" antecedent="c313662" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671356" antecedent="c313692" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671357" antecedent="c313689" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671358" antecedent="c313764" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671359" antecedent="c313647" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671360" antecedent="c313649" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671361" antecedent="c313714" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671362" antecedent="c313740" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671363" antecedent="c313667" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671364" antecedent="c313668" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671365" antecedent="c313670" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671366" antecedent="c313617" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671367" antecedent="c313681" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671368" antecedent="c313724" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671369" antecedent="c313745" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671370" antecedent="c313725" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671371" antecedent="c313691" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671372" antecedent="c313732" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671373" antecedent="c313659" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671374" antecedent="c313656" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671375" antecedent="c313766" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671376" antecedent="c313700" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671377" antecedent="c313751" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671378" antecedent="c313709" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671379" antecedent="c313779" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671380" antecedent="c313763" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671381" antecedent="c313767" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671382" antecedent="c313630" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671383" antecedent="c313735" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671384" antecedent="c313729" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671385" antecedent="c313676" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671386" antecedent="c313793" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671387" antecedent="c313685" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671388" antecedent="c313640" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671389" antecedent="c313739" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671390" antecedent="c313762" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671391" antecedent="c313654" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671392" antecedent="c313673" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671393" antecedent="c313693" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671394" antecedent="c313697" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671395" antecedent="c313794" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671396" antecedent="c313744" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671397" antecedent="c313780" consequent="c313836" confidence="1" support="0.172414"
+                         lift="4.14286">
+            <Extension name="a" value="5"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="2"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671398" antecedent="c313699" consequent="c313836" confidence="0.75" support="0.103448"
+                         lift="3.10714">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671399" antecedent="c313760" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671400" antecedent="c313733" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671401" antecedent="c313755" consequent="c313836" confidence="0.8" support="0.137931"
+                         lift="3.31429">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="1"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="21"/>
+        </AssociationRule>
+        <AssociationRule id="1671402" antecedent="c313823" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671403" antecedent="c313826" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671404" antecedent="c313796" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671405" antecedent="c313810" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671406" antecedent="c313817" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671407" antecedent="c313816" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671408" antecedent="c313803" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671409" antecedent="c313783" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671410" antecedent="c313812" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671411" antecedent="c313813" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671412" antecedent="c313792" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671413" antecedent="c313778" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671414" antecedent="c313664" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671415" antecedent="c313736" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671416" antecedent="c313805" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671417" antecedent="c313663" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671418" antecedent="c313756" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671419" antecedent="c313754" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671420" antecedent="c313631" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671421" antecedent="c313741" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671422" antecedent="c313782" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671423" antecedent="c313710" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671424" antecedent="c313718" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671425" antecedent="c313738" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671426" antecedent="c313781" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671427" antecedent="c313675" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671428" antecedent="c313774" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671429" antecedent="c313684" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671430" antecedent="c313723" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671431" antecedent="c313765" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671432" antecedent="c313757" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671433" antecedent="c313776" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671434" antecedent="c313719" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671435" antecedent="c313758" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671436" antecedent="c313672" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671437" antecedent="c313785" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671438" antecedent="c313698" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671439" antecedent="c313707" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671440" antecedent="c313761" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671441" antecedent="c313807" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671442" antecedent="c313773" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671443" antecedent="c313753" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671444" antecedent="c313802" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671445" antecedent="c313799" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671446" antecedent="c313821" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671447" antecedent="c313820" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671448" antecedent="c313770" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671449" antecedent="c313712" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671450" antecedent="c313808" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671451" antecedent="c313815" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671452" antecedent="c313786" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671453" antecedent="c313814" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671454" antecedent="c313819" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671455" antecedent="c313824" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671456" antecedent="c313828" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671457" antecedent="c313811" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671458" antecedent="c313798" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671459" antecedent="c313804" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671460" antecedent="c313818" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671461" antecedent="c313775" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671462" antecedent="c313788" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671463" antecedent="c313748" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671464" antecedent="c313743" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671465" antecedent="c313787" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671466" antecedent="c313769" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671467" antecedent="c313825" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671468" antecedent="c313790" consequent="c313836" confidence="1" support="0.137931"
+                         lift="4.14286">
+            <Extension name="a" value="4"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="3"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671469" antecedent="c313789" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671470" antecedent="c313822" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671471" antecedent="c313809" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671472" antecedent="c313777" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671473" antecedent="c313747" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671474" antecedent="c313827" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671475" antecedent="c313829" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671476" antecedent="c313806" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671477" antecedent="c313795" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+        <AssociationRule id="1671478" antecedent="c313800" consequent="c313836" confidence="1" support="0.103448"
+                         lift="4.14286">
+            <Extension name="a" value="3"/>
+            <Extension name="b" value="0"/>
+            <Extension name="c" value="4"/>
+            <Extension name="d" value="22"/>
+        </AssociationRule>
+    </AssociationModel>
+</PMML>
