@@ -141,7 +141,7 @@ If you want to solve a task with only one attribute in consequent, it is possibl
 CONSEQUENT_ATTRIBUTE_NAME = "" #setup name of attribute in consequent
 
 antecedent=[]
-for attribute_name in attributes_datafields_map:
+for (col,attribute_name) in attributes_datafields_map.items():
   if attribute_name!=CONSEQUENT_ATTRIBUTE_NAME:
      antecedent.append({"attribute":attribute_name})  
 
