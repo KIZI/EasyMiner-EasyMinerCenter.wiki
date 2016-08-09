@@ -23,7 +23,6 @@ The API key has to be included in all request sent to the API endpoint. It can b
 The following section presents a sample use of the API in Python. The code uses the libraries and constants
 ```python
 import requests,json
-import pandas
 import time
 
 API_KEY = ''
