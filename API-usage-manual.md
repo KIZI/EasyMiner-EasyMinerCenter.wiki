@@ -2,7 +2,7 @@
 
 EasyMiner provides complex API for usage of almost all functionality implemented in all modules of the EasyMiner project.
 
-The work using API is fully combinable with the work usign UI. 
+The work using API is fully combinable with the work using UI. 
 
 ## API Location
 API is available on the URL {APPLICATION_URL}**/api**, where {APPLICATION_URL} is the location of EasyMinerCenter.
@@ -11,13 +11,13 @@ The API is documented using Swagger ([see documentation on our development serve
 
 ### API KEY
 For usage of the API, the **API KEY** is required. This key is unique for each user. You can find it in the graphical UI:
-1. go to the {APPLICATION_URL}
-2. log-in using your user account
-3. click on the "user image" on the in the top right corner of the screen and use the link *Show my profile*
+1. Go to the {APPLICATION_URL}
+2. Log-in using your user account
+3. Click on the "user image" on the in the top right corner of the screen and use the link *Show my profile*
   * alternatively, you can go the site {APPLICATION_URL}**/em/user/details**
-4. copy your API KEY  
+4. Copy your API KEY  
 
-The API key has to be included in all request sent to the API endpoint. It can be attachet in the GET param ```?apiKey={YOUR_API_KEY}``` or send in a header: ```Authorization: ApiKey {YOUR_API_KEY}```  
+The API key has to be included in all request sent to the API endpoint. It can be attached in the GET param ```?apiKey={YOUR_API_KEY}``` or send in a header: ```Authorization: ApiKey {YOUR_API_KEY}```  
 
 ## Example usage of the API 
 The following section presents a sample use of the API in Python. The code uses the libraries and constants
@@ -33,7 +33,7 @@ The included response data are based on the test file:
 * [loans.csv](./api-example-data/loans.csv)
 
 ### Upload data
-EasyMiner supports data saved in a CSV file. Small files can be simply send in the POST request using this API. Big files can be uploaded using the UI or using the uploader in the module Easyminer-Data.
+EasyMiner supports data saved in a CSV file. Small files can be simply send in the POST request using this API. Big files can be uploaded using the UI or using the uploader in the module EasyMiner-Data.
 
 Once the data file is uploaded, it can be used for solving of more data mining tasks.
 
@@ -88,7 +88,7 @@ for col in df.columns:
 ```
 
 ### Create (define) data mining task
-For new task definition it is necessary to input 3 types of params:
+For new task definition it is necessary to input 3 types of parameters:
 * attributes list for antecedent
 * attributes list for consequent
 * threshold values of requested interest measures
