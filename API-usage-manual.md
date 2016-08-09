@@ -247,19 +247,53 @@ How to interpret found rules? We can explain it on a single rule from the exampl
 ```
 amount(30000.0) & district(Uherske Hradiste) → rating(C)
 
-  confidende = 0.889
+  confidence = 0.889
   support =  0.012
   a=72, b=9, c=3555, d=2545 
 ```
 
+#### Antecedent and consequent 
+
+| Rule part | Content                                      |
+|-----------|----------------------------------------------|
+| antecedent| amount(30000.0) & district(Uherske Hradiste) |
+| consequent| rating(C)                                    |
+
+Antecedent and consequent are conjunctions of attributes with concrete values characterizing records from the analyzed dataset. The relation between antecedent and consequent is characterized using [interest measures](#interest-measures).
+
+For classification purposes, the antecedent can be identified as condition of the rule, consequent is the result of classification.
+
+#### Interest measures
 Interest measures are calculated from the four field table:
+
+|                    | **consequent** | **not consequent** |
+|--------------------|----------------|--------------------|
+| **antecedent**     | a              | b                  |
+| **not antecedent** | c              | c                  |
+
+with concrete values, the table is: 
 
 |                    | **consequent** | **not consequent** |
 |--------------------|----------------|--------------------|
 | **antecedent**     | 72             | 9                  |
 | **not antecedent** | 3555           | 2545               |
 
-**TODO**
+Usable interest measures are defined formulas:
+
+| Interest measure | Formula                       |
+|------------------|-------------------------------|
+| confidence       | a / (a+b)                     |
+| support          | a / (a+b+c+d)                 |
+| lift             | a * (a+b+c+d) / ((a+b)*(a+c)) |
+
+#### Interpretation of the rule
+The dataset used for data mining contains records relating to the rating of loans. The translation into natural language is:
+
+*When the given characterized person lives in the district "Uherske Hradiste" and the amount is "30000", then the loan rating is "C".*
+
+This rule is valid with the
+ * *confidence = 0.889* - also when the person lives in the district "Uherske Hradiste" and the amount is "30000", the rating is "C" with the probability 88,9%
+ * *support = 0.012* - 1,2% of the records in the analyzed dataset are about persons with district "Uherske Hradiste" and the amount "30000" 
 
 # Complex demo code
 The following Python code represents an complex example of usage of the EasyMiner API.
