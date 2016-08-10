@@ -95,7 +95,11 @@ For new task definition it is necessary to input 3 types of parameters:
 
 For attributes, it is also possible to fix its value.
 
-In the following example, we define a task pattern in the form *city('Prague') AND amount(\*) -> rating(\*)* with interest measures *confidence* and *support*.
+In the following example, we define a task pattern in the form 
+```
+city('Prague') AND amount(*) -> rating(*)
+```
+with interest measures *confidence* and *support*.
 
 ```python
 json_data = json.dumps({"miner": miner_id,
