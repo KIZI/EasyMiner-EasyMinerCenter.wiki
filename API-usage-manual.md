@@ -14,7 +14,7 @@ For usage of the API, the **API KEY** is required. This key is unique for each u
 1. Go to the {APPLICATION_URL}
 2. Log-in using your user account
 3. Click on the "user image" on the in the top right corner of the screen and use the link *Show my profile*
-  * alternatively, you can go the site {APPLICATION_URL}**/em/user/details**
+  * alternatively, you can go to the site {APPLICATION_URL}**/em/user/details**
 4. Copy your API KEY  
 
 The API key has to be included in all request sent to the API endpoint. It can be attached in the GET param ```?apiKey={YOUR_API_KEY}``` or send in a header: ```Authorization: ApiKey {YOUR_API_KEY}```  
@@ -45,7 +45,7 @@ r = requests.post(API_URL+'/datasources?separator=%2C&encoding=utf8&type=limited
 datasource_id= r.json()["id"]
 ```
 
-The response of this requests contain details about the uploaded datasource. For next usage, it is necessary to parse at least the "id".
+The response of this request contain details about the uploaded datasource. For next usage, it is necessary to parse at least the "id".
 
 For usage of an existing datasource, you can identify it using the *id*. The list of available datasources can be loaded using the request:
  
@@ -296,7 +296,7 @@ This rule is valid with the
  * *support = 0.012* - 1,2% of the records in the analyzed dataset are about persons with district "Uherske Hradiste" and the amount "30000" 
 
 # Complex demo code
-The following Python code represents an complex example of usage of the EasyMiner API.
+The following Python code represents a complex example of usage of the EasyMiner API.
 
 For this demo, we use a preprocessed version of dataset [ESIF Finance details](./api-example-data/esif.csv) from the project OpenBudgets.eu. Original version of this dataset [is available there](https://github.com/openbudgets/datasets/tree/master/ESIF/2014/raw). 
 
