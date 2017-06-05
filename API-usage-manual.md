@@ -67,7 +67,7 @@ miner_id= r.json()["id"]
 ```  
 
 ### Preprocess data (create attributes from data fields)
-Currently, the cloud version of EasyMiner supports only one preprocessing method called "each value - one bin". (More sophisticated methods are in development.)
+Currently, the cloud version of EasyMiner supports preprocessing methods each value-one bin, nominal enumeration, interval enumeration, equidistant intervals, equifrequent intervals and equisized interfals.
 You have to send preprocessing request for each required data field.
 
 The following code reads the list of available data fields and sends the preprocessing requests for them.
