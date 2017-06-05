@@ -1,11 +1,12 @@
 For installation of the EasyMiner project, you have to follow these steps:
 
 1. Install at least one of the available data mining backends
+ * [EasyMiner-Backend](https://github.com/KIZI/EasyMiner-Backend)
  * [EasyMiner-Apriori-R](https://github.com/KIZI/EasyMiner-Apriori-R) - requires *R server*
  * [EasyMiner-LM-Connect](https://github.com/KIZI/EasyMiner-LM-Connect) - requires [LISp-Miner](http://lispminer.vse.cz), available only for Windows
 2. Install and configure **EasyMinerCenter** (available in this repository) with all submodules
 
-##Instalation requirements
+## Instalation requirements
 For using of EasyMinerCenter, you have to meet these conditions:
 * Web server with support of .htaccess and PHP
  * Support for *mod_rewrite* and *mod_headers* is required.
